@@ -5,6 +5,6 @@
 * [Adjusting Camera Settings][Adjusting Camera Settings]
 
 [installation]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/How-to-Install
-[Uploading Images]: 
+[Uploading Images]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Uploading-Images
 [Uploading Calibration Files]: https://github.com/myproject/wiki/User-manual
 [Adjusting Camera Settings]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Adjusting-Camera-Settings
