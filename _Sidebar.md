@@ -6,5 +6,5 @@
 
 [installation]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/How-to-Install
 [Uploading Images]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Uploading-Images
-[Uploading Calibration Files]: https://github.com/myproject/wiki/User-manual
+[Uploading Calibration Files]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Uploading-Calibration-Files
 [Adjusting Camera Settings]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Adjusting-Camera-Settings
