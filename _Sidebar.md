@@ -1,9 +1,9 @@
 # Menu
-* [Home][Home]
-* [Installation][Installation]
-* [Uploading Images][Uploading Images]
-* [Uploading Calibration Files][Uploading Calibration Files]
-* [Adjusting Camera Settings][Adjusting Camera Settings]
+*** [Home][Home]**
+*** [Installation][Installation]**
+*** [Uploading Images][Uploading Images]**
+*** [Uploading Calibration Files][Uploading Calibration Files]**
+*** [Adjusting Camera Settings][Adjusting Camera Settings]**
 
 [Home]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki
 [Installation]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/How-to-Install
