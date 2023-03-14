@@ -4,6 +4,7 @@
 * [Uploading Calibration Files][Uploading Calibration Files]
 * [Adjusting Camera Settings][Adjusting Camera Settings]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[installation]: https://github.com/myproject/wiki/Home
+[Uploading Images]: https://github.com/myproject/wiki/Technical-documentation
+[Uploading Calibration Files]: https://github.com/myproject/wiki/User-manual
+[Adjusting Camera Settings]: 
