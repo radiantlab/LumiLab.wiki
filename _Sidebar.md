@@ -1,26 +1,27 @@
 * [Home][Home]
-# Menu
-* [Installation][Installation]
-* [Uploading Images][Uploading Images]
-* [Uploading Calibration Files][Uploading Calibration Files]
-* [Adjusting Camera Settings][Adjusting Camera Settings]
+# Installation
+* [Windows][Windows]
+* [MacOS][MacOS]
+* [Linux][Linux]
+
 
 # Making of 
 * [Libraries][Libraries]
 * [Sub-Module][Sub-Module]
 * [Figma/Design][Figma/Design]
 
-#Step By Step Guide
-
+# Step By Step Guide
 * [Uploading Images][Uploading Images]
 * [Uploading Calibration Files][Uploading Calibration Files]
 * [Adjusting Camera Settings][Adjusting Camera Settings]
 
 [Home]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki
-[Installation]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/How-to-Install
 [Uploading Images]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Uploading-Images
 [Uploading Calibration Files]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Uploading-Calibration-Files
 [Adjusting Camera Settings]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Adjusting-Camera-Settings
 [Libraries]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Libraries
 [Sub-Module]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Sub-Module
 [Figma/Design]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Figma-Design
+[Windows]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Windows
+[MacOS]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/MacOS
+[Linux]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Linux
