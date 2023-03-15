@@ -7,7 +7,7 @@
 
 # Making of 
 * [Libraries][Libraries]
-* [Sub-Module][Sub-Module]
+* [Sub-Module (Radiance Pipeline)][Sub-Module]
 * [Figma/Design][Figma/Design]
 
 # Step By Step Guide
