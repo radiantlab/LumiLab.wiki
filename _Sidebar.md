@@ -5,6 +5,10 @@
 * [Uploading Calibration Files][Uploading Calibration Files]
 * [Adjusting Camera Settings][Adjusting Camera Settings]
 
+# Making of 
+* [Libraries][Libraries]
+* [Sub-Module][Sub-Module]
+* [figma][Figma]
 [Home]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki
 [Installation]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/How-to-Install
 [Uploading Images]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Uploading-Images
