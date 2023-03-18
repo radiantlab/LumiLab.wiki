@@ -1,1 +1,4 @@
-[placeholder]
+PyQt5 
+
+
+PySide2
