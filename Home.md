@@ -49,6 +49,8 @@ Our tool is completely open source and free to use. However, while other free GU
 _There is one section or link/call to action (CTA) for visitors to contact you
 This can either be an email address, a form, a link to create a new GitHub issue or discussion, a link to Discord, or any other meaningful means of communication for your audience. Think about the type of users that will reach out. You can have multiple options._
 
+Use the [issues](https://github.com/XiangyuLijoey/HDRICalibrationTool/issues) tab to submit an issue.
+
 If necessary, you can contact the author Clotilde Pierson via email here:
 [Clotilde's preferred contact info]
 
