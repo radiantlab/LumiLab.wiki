@@ -63,7 +63,7 @@ The documentation does not necessarily need to be on the same page. Finding supp
 
 This wiki has other pages that you can utilize to learn more about the app:
 * See the "Installation" section for Windows, MacOS, and Linux installation guides and video tutorials (coming soon).
-* See the "Making Of" section to learn more about how this application was created and what went into the design.
+* See the "Making Of" section to learn more about how this application was created, documentation, and what went into the design.
 * Our "Step by Step Guide" section has more infor for each step of the user input.
 
 ***
