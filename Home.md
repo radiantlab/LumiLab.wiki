@@ -40,7 +40,7 @@ Our tool serves as a user-friendly GUI that runs a pipeline of Radiance commands
 _The value proposition (VP) of your project/product is clearly stated and meaningful for your audience
 Don't have a "value proposition" section in the page. Instead, have something like "Why X?" or "How is X different?", or simply list key VPs with a description. It should be self-explanatory._
 
-Our tool is completely open source and free to use. However, while other free GUIs for this LDR-merging process exist, ours has a focus on usability, and underwent multiple iterations based on user evaluation. We performed 3 user evaluation studies, with volunteers ranging from graduate students in the field, familiar with this process, to undergraduate students who were brand new to this scope. With their input, we were able to adjust our design to be clear and simple to use for many.
+Our tool is open source and free to use. It performs HDR image merging according to the validated process outlined in [0]. In addition, it has been user tested by 3 user evaluation studies, with volunteers ranging from graduate students in the field, familiar with this process, to undergraduate students who were brand new to this scope. With their input, we were able to adjust our design to be clear and simple to use for many.
 
 
 ***
@@ -67,3 +67,5 @@ This wiki has other pages that you can utilize to learn more about the app:
 * Our "Step by Step Guide" section has more infor for each step of the user input.
 
 ***
+
+[0] https://www.tandfonline.com/doi/full/10.1080/15502724.2019.1684319
