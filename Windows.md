@@ -1,1 +1,1 @@
-[placeholder]
+[The process of converting the current code to an exe has yet to be completed (goal for next term). Placeholder for now.]
