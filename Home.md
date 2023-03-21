@@ -1,6 +1,6 @@
 This is the Wiki for HDRI Calibration Tool.
 
-The HDRI Calibration Tool was designed to automate the process of merging multiple LDR images together and generating an HDR image. It is not a standalone app, and is meant to be used alongside the app Radiance. This is an entirely free, open-sourced application developed by a small group of undergraduate Computer Science students at Oregon State University.
+The HDRI Calibration Tool was designed to automate the process of merging multiple LDR images together and generating a calibrated HDR image using the tool Radiance. This is an entirely free, open-sourced application developed by a small group of undergraduate Computer Science students at Oregon State University.
 
 To read more about the process of generating an HDR image from LDR image input, see the research paper by Clotilde Pierson [here](https://drive.google.com/file/d/1qsz_XRwYatku_1YtNC-kbFxNRNs4Izno/view?usp=sharing).
 
