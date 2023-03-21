@@ -11,7 +11,7 @@ Run with `radiance_pipeline.radiance_pipeline.radiance_pipeline`
 ## Installation
 
 This project requires Python 3, Radiance, and HDRGen.
-For Windows users, the GNU package'sed for Windows' is necessary to have installed and on the PATH.
+For Windows users, the GNU package 'sed for Windows' is required to be installed and added to the PATH.
 
 Install Radiance from https://www.radiance-online.org/
 
