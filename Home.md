@@ -8,7 +8,7 @@ To read more about how our application interacts with Radiance (Back-End), pleas
 
 
 ***
-# Credits
+## Credits
 
 Author: Dr. Clotilde Pierson
 
@@ -19,7 +19,7 @@ Contributors:
 
 
 ***
-# Motivation
+## Motivation
 
 In the field of Architectural Design, researchers use High-Dynamic Range (HDR) images to learn more about lighting in an environment. HDR cameras are very expensive, but there is also a way to merge multiple Low-Dynamic Range (LDR) images of varying exposures into a single HDR image using free software called Radiance.
 
@@ -28,13 +28,13 @@ Currently, the way to utilize Radiance for this process is through the Command-L
 Our tool serves as a user-friendly GUI that runs a pipeline of Radiance commands so that people of varying technological experiences can generate their own HDR images.
 
 ***
-# Purpose
+## Purpose
 
 Our tool is fully open-source and free to use. It performs HDR image merging according to the validated process outlined in [0]. In addition, it has been user tested by 3 user evaluation studies, with volunteers ranging from graduate students in the field, familiar with this process, to undergraduate students who were brand new to this scope. With their input, we were able to adjust our design to be clear and simple to use for many.
 
 
 ***
-# Contact Information
+## Contact Information
 
 Use the [issues](https://github.com/XiangyuLijoey/HDRICalibrationTool/issues) tab to submit an issue.
 
@@ -43,7 +43,7 @@ If necessary, you can contact the author Clotilde Pierson via email here:
 
 
 ***
-# Wiki
+## Wiki
 
 This wiki has other pages that you can utilize to learn more about the app:
 * See the "Installation" section for Windows, MacOS, and Linux installation guides and video tutorials (coming soon).
@@ -51,6 +51,6 @@ This wiki has other pages that you can utilize to learn more about the app:
 * Our "Step by Step Guide" section has more infor for each step of the user input.
 
 ***
-# References
+## References
 
 [0][Luminance Maps for Daylighting Studies from High Dynamic Range Photography](https://www.tandfonline.com/doi/full/10.1080/15502724.2019.1684319)
