@@ -7,15 +7,7 @@ To read more about the process of generating an HDR image from LDR image input, 
 To read more about how our application interacts with Radiance (Back-End), please visit the page [here](https://github.com/zimmermannliam/radiance_pipeline/wiki). 
 
 
-***
-## Credits
 
-Author: Dr. Clotilde Pierson
-
-Contributors:
-* Liam Zimmermann
-* Xiangyu Li
-* Nathaniel Klump
 
 
 ***
@@ -49,6 +41,16 @@ This wiki has other pages that you can utilize to learn more about the app:
 * See the "Installation" section for Windows, MacOS, and Linux installation guides and video tutorials (coming soon).
 * See the "Making Of" section to learn more about how this application was created, documentation, and what went into the design.
 * Our "Step by Step Guide" section has more infor for each step of the user input.
+
+***
+## Credits
+
+Author: Dr. Clotilde Pierson
+
+Contributors:
+* Liam Zimmermann
+* Xiangyu Li
+* Nathaniel Klump
 
 ***
 ## References
