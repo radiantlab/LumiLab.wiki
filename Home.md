@@ -52,4 +52,4 @@ This wiki has other pages that you can utilize to learn more about the app:
 
 ***
 
-[0] [Luminance Maps for Daylighting Studies from High Dynamic Range Photography(https://www.tandfonline.com/doi/full/10.1080/15502724.2019.1684319)
+[0][Luminance Maps for Daylighting Studies from High Dynamic Range Photography](https://www.tandfonline.com/doi/full/10.1080/15502724.2019.1684319)
