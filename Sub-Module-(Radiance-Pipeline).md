@@ -10,7 +10,11 @@ Run with `radiance_pipeline.radiance_pipeline.radiance_pipeline`
 
 ## Installation
 
-See the Install section
+This project requires Python 3, Radiance, and HDRGen.
+
+Install Radiance from https://www.radiance-online.org/
+
+Install HDRGen from: http://anyhere.com/
 
 ## Input
 
