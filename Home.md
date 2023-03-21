@@ -8,7 +8,7 @@ To read more about how our application interacts with Radiance (Back-End), pleas
 
 
 ***
-
+# Credits
 
 Author: Dr. Clotilde Pierson
 
