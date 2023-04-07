@@ -35,6 +35,7 @@ Use the [issues](https://github.com/XiangyuLijoey/HDRICalibrationTool/issues) ta
 If an issue is more pertinent to the back-end of the project, submit a [Radiance Pipeline issue](https://github.com/zimmermannliam/radiance_pipeline/issues).
 
 If necessary, you can contact the author Clotilde Pierson via email here:
+
 clotilde.pierson (at) oregonstate.edu
 
 
