@@ -5,3 +5,17 @@ To use the HDRI Calibration Tool, clone the repository, and navigate to the foll
 ~\HDRICalibrationTool\dist\HDRI Calibration Tool
 
 Here, you will find an executable called "HDRI Calibration Tool.exe". Double-click this to run, and the app should launch alongside a terminal window where output will be redirected. 
+
+***
+##Bundling with PyInstaller
+
+First, ensure PyInstaller is installed via 'pip install PyInstaller'.
+
+To re-bundle the project with PyInstaller, use the '--add-data "[source];[destination]' flag for the files/directories to bundle.
+Use the '-n "[Executable Name]"' flag to rename the resulting directory and executable.
+
+For Version 0.9, this was the command run:
+```
+pyinstaller main.py --add-data "image_preview.py;." --add-data "image_uploader.py;." --add-data "progress_window.py;." --add-data "ui_main.py;." --add-data "upload_file_region.py;." --add-data "upload_image_region.py;." --add-data "assets;assets" --add-data "radiance_pipeline;radiance_pipeline" --add-data "styles;styles" -n "HDRI Calibration Tool"
+
+```
