@@ -6,6 +6,7 @@ To use the HDRI Calibration Tool, clone the repository, and navigate to the foll
 
 Here, you will find an executable called "HDRICalibrationTool.exe". Double-click this to run, and the app should launch alongside a terminal window where output will be redirected. 
 
+
 ***
 ## Prerequisites for use
 
@@ -28,5 +29,16 @@ Use the '-n "[Executable Name]"' flag to rename the resulting directory and exec
 For Version 0.9, this was the command run:
 ```
 pyinstaller main.py --add-data "image_preview.py;." --add-data "image_uploader.py;." --add-data "progress_window.py;." --add-data "ui_main.py;." --add-data "upload_file_region.py;." --add-data "upload_image_region.py;." --add-data "assets;assets" --add-data "radiance_pipeline;radiance_pipeline" --add-data "styles;styles" -n "HDRICalibrationTool"
-
 ```
+
+
+***
+## Windows-specific troubleshooting
+
+### Application and console window closes with no error message
+You can check the 'temp' directory located at ~\HDRICalibrationTool\dist\HDRICalibrationTool\temp and look at the file sizes.
+
+#### output9.hdr and output10.hdr both have a size of 0KB
+A common cause for this is that 'sed for windows' is not installed, or it's not on the system PATH. It's worth noting that after adding it to the PATH, restarting the computer may be necessary for it to be found on PATH.
+
+Ensure 'sed for windows' is on the system PATH. The default install location is something like 'C:\Program Files (x86)\GnuWin32', and I added the direcotry 'C:\Program Files (x86)\GnuWin32\bin' to my PATH so that 'sed.exe' inside of the \bin folder could be found
