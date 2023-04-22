@@ -10,8 +10,9 @@ Here, you will find an executable called "HDRICalibrationTool.exe". Double-click
 ## Prerequisites for use
 
 As of v0.9, Windows users must:
-- Have sed for windows installed and on PATH (see: https://gnuwin32.sourceforge.net/packages/sed.htm)
-- Have Radiance on the PATH
+- sed for windows must be installed and on PATH (see: https://gnuwin32.sourceforge.net/packages/sed.htm)
+- Radiance must be installed and on the PATH
+- HDRgen must be installed and on the PATH (see: http://anyhere.com/)
 - Any directory that is a parent to the tool's cloned repository must **not** contain any space characters
 
 
