@@ -28,7 +28,7 @@ Use the '-n "[Executable Name]"' flag to rename the resulting directory and exec
 
 For Version 0.9, this was the command run:
 ```
-pyinstaller main.py --add-data "image_preview.py;." --add-data "image_uploader.py;." --add-data "progress_window.py;." --add-data "ui_main.py;." --add-data "upload_file_region.py;." --add-data "upload_image_region.py;." --add-data "assets;assets" --add-data "radiance_pipeline;radiance_pipeline" --add-data "styles;styles" -n "HDRICalibrationTool"
+pyinstaller main.py --add-data "image_preview.py;." --add-data "image_uploader.py;." --add-data "progress_window.py;." --add-data "ui_main.py;." --add-data "upload_file_region.py;." --add-data "upload_image_region.py;." --add-data "assets;assets" --add-data "radiance_pipeline;radiance_pipeline" --add-data "styles;styles" --hidden-import shiboken2.shiboken2 -n "HDRICalibrationTool"
 ```
 
 
