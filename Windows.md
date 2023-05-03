@@ -8,7 +8,7 @@ Here, you will find an executable called "HDRICalibrationTool.exe". Double-click
 
 
 ***
-## Prerequisites for use
+## ***IMPORTANT*** Prerequisites for use
 
 As of v0.9, Windows users must:
 - sed for windows must be installed and on PATH (see: https://gnuwin32.sourceforge.net/packages/sed.htm)
