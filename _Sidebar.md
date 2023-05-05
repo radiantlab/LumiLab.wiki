@@ -22,7 +22,7 @@
 [Adjusting Camera Settings]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Adjusting-Camera-Settings
 [Libraries]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Libraries
 [Sub-Module]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Sub-Module-(Radiance-Pipeline)
-[Figma/Design]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Figma-Design
+[Figma Design]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Figma-Design
 [Windows]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Windows
 [MacOS]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/MacOS
 [Linux]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Linux
