@@ -43,7 +43,7 @@ clotilde.pierson (at) oregonstate.edu
 ## Wiki
 
 This wiki has other pages that you can utilize to learn more about the app:
-* See the "Installation" section for Windows, MacOS, and Linux installation guides and video tutorials (coming soon).
+* See the "Installation" section for Windows, MacOS, and Linux installation guides.
 * See the "Making Of" section to learn more about how this application was created, documentation, and what went into the design.
 * Our "Step by Step Guide" section has more infor for each step of the user input.
 
