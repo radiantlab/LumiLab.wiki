@@ -5,6 +5,7 @@ Notes on some files used to implement the application and their functions.
 ---
 ### progress_window.py
 This is the class object that is created when the pipeline has enough info to send to Radiance. It creates a RadianceData object (see Radiance Pipeline submodule in Wiki sidebar) and fills it with the user input. It opens a window to show the progress of the process, and updates it over time.
+
 #### __init__( MainWindow )
 This function initializes the QProgressBar widget, and creates the window. It also calls the startRadiancePipeline() function.
 
@@ -15,14 +16,14 @@ This event function calls the setValue function on the progress bar to update th
 This function creates a RadianceData class object and fills all the apprpriate attributes given the user-uploaded input. It starts a Thread.
 
 ##### update()
-This function updates the progress based on a Repeat_Timer, as it watches the Radiance ppeline output.
+This function updates the progress based on a Repeat_Timer, as it watches the Radiance pipeline output.
 
 
 ---
 ### upload_file_region.py
-This is a class for a creating region to insert into the application that has the ability to upload a single file to via drag and drop or a click to browse button. 
+This is a class for a creating region to insert into the application that has the ability to upload a single file to via drag and drop or a click-to-browse button. 
 
-It contains functions to perform simple validation on the uploaded file, based on the 4 types of calibration files (vignetting, fisheye correction, camera factor, ND filter) and the camera response function. These parse the uploaded file and depending on the type of file it is expecting, will set a flag 'fileIsValid', which can be accessed from the main window object for further validation logic.
+It contains functions to perform simple validation on the uploaded file, based on the 4 types of calibration files (vignetting, fisheye correction, calibration factor, ND filter) and the camera response function. These parse the uploaded file and depending on the type of file it is expecting, will set a flag 'fileIsValid', which can be accessed from the main window object for further validation logic.
 
 The class stores the file path of the uploaded file into the filePathLabel attribute, and sets the object's appropriate file path property in the main window through the validateFile() function.
 
@@ -137,7 +138,7 @@ The function to validate calibration factor files. Parses and checks if the form
 
         `4 3.17448333333332 -3.61331666666663 1.40380333333329 0.0321496266666864 0.00287970333333048`
 
-    This first line translates to the function: Red f(x)= 2.48x^4 - 2.57x^3 + 1x^2 + 0.08x + 0
+    This first line translates to the function: Red f(x)= 2.48x^4 - 2.57x^3 + 1x^2 + 0.08x^1 + 0x^0
 
 #### formatRspAsFunction
 Not actually called by the app. Performs the function translation like in the rsp_validation() example above: ingests the rsp file, returns the result formatted.
@@ -224,3 +225,5 @@ This event function is for when the object's 'remove' button is clicked. It remo
 #### setWidgetStyle()
 This function applies styling based on the styles/image_preview_styles.css stylesheet.
 
+
+---
