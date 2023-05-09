@@ -1,9 +1,21 @@
 # Files
 ## Notes on some files used to implement the application
-
+---
 ### progress_window.py
 This is the class object that is created when the pipeline has enough info to send to Radiance. It creates a RadianceData object (see Radiance Pipeline submodule in Wiki sidebar) and fills it with the user input. It opens a window to show the progress of the process, and updates it over time.
+#### __init__( MainWindow )
+This function initializes the QProgressBar widget, and creates the window. It also calls the startRadiancePipeline() function.
 
+#### on_count_changed( value )
+This event function calls the setValue function on the progress bar to update the value of the progress.
+
+#### startRadiancePipeline( MainWindow )
+This function creates a RadianceData class object and fills all the apprpriate attributes given the user-uploaded input. It starts a Thread.
+
+##### update()
+This function updates the progress based on a Repeat_Timer, as it watches the Radiance ppeline output.
+
+---
 ### upload_file_region.py
 This is a class for a creating region to insert into the application that has the ability to upload a single file to via drag and drop or a click to browse button. 
 
@@ -11,13 +23,130 @@ It contains functions to perform simple validation on the uploaded file, based o
 
 The class stores the file path of the uploaded file into the filePathLabel attribute, and sets the object's appropriate file path property in the main window through the validateFile() function.
 
+#### __init__( regionName, regionSize, fileType )
+* regionSize expects a numeric list in the format [regionWidth, regionHeight]
+    * default size is 128x128
+* fileType expects a single integer to denote the type of file, which determines what basic validation will be used on the uploaded file:
+    * fileType = 0 : Any file type (default)
+    * fileType = 1 : .cal
+    * fileType = 2 : .rsp
+
+This function defines the widgets and sets file QPixmaps, and sets default flag values. The create() funcion is then called.
+
+#### create()
+This function uses the setObjectName function to apply names to the widgets. It also applies the specifed region size to the layout, passed in from __init__. Button and checkbox click events are connected here. Checkbox label text is set here based on the upload refion file type define in __init__. The function then sets the widget properties and initializes the layout.
+
+#### initRegionLayout()
+This function sets up the layout of the region object.
+
+#### dragEnterEvent( event )
+This is the drag event for when an entity is dragged over the region. It only accepts the drag event if:
+* There is not already a file uploaded, determined by the 'hasFile' flag
+* There are multiple files being drug into the region (1 max for the upload_file_region object)
+* The file type is not in the following list:
+    * .txt
+    * .cal
+    * .rsp
+
+#### dropEvent( event )
+This function occurs when a drug file that is accepted is dropped onto the region, after a mouse release event. It retrieves the filepath for the file and sets the filePathLabel attribute of the upload_file_region object.
+
+#### removeButtonClicked()
+This event function happens when the 'Remove' button is clicked, which appears on the upload_file_region object when there is an uploaded file. It resets the widget's properties to the default, empty state.
+
+#### swapRegionInUse()
+This checkbox click event function swaps the state of the upload_file_region object. This is for the functionality of "opting-out" of including a specific file from the overall pipeline process (e.g. a user does not have a vignetting correction calibration file). The function will set the 'isEnabled' flag on the upload_file_region object, and based on that flag value, updates the styling. It resets the filePathLabel attribute to empty string "" when it is re-enabled.
+
+#### resetWidgetProperties()
+This function resets the object flags, clears label text to empty string"", and calls the setWidgetProperties() function to help change styling based on the new flag values.
+
+#### getFileNameFromPath( path )
+This function parses the filename path and extracts just the filename and type, used for displaying the file name to the user after they upload a file.
+
+#### browseFiles()
+This function opens the file dialog box so the user can select 1, multiple, or no files to upload. This is the event function for the region's browse button. It has logic to handle accepting file types of the specified region file type.
+
+#### fileUploadedEvent()
+This event function occurs when a file is uploaded. It will validate the file by calling validateFile(), and then set the widget properties so the styling reflects the change.
+
+#### setWidgetVisibility()
+Logic to set the visibilty of object widgets based on flag values.
+
+#### setWidgetStyle()
+Uses the setProperty function to set attributes on region widgets based on flags, then applies styling based on the styles/upload_file_region_styles.css stylesheet.
+
+#### setWidgetStates()
+Sets the enabled property of region widgets based on the isEnabled flag. Also sets the setAcceptDrops property.
+
+#### setWidgetProperties()
+This function calls the setWidgetVisibility(), setWidgetStates(), and setWidgetStyling() functions to set the region's widget properties.
+
+#### validateFile()
+This function performs basic validation on the uploaded file. Based on the object name used to denote the tyoe of file the region is for, it calls the appropriate file validation function. If it returns true, the MainWindow object's pipeline object fills the appropriate filePath attribute.
+
+#### vc_validation()
+The function to validate vignetting correction files. Parses and checks if the following variables are defined:
+* r
+* sf
+* ro
+* go
+* bo
+Returns a boolean value if all of these exist or not. Formatting should not matter, as all whitespace is removed before checking.
+
+#### fc_validation()
+The function to validate fisheye correction files. Parses and checks if the following variables are defined:
+* map_inverse
+* inp_r
+* mapped_r
+* rmult
+* xoff
+* yoff
+* ro
+* go
+* bo
+* rad(r)
+Returns a boolean value if all of these exist or not. Formatting should not matter, as all whitespace is removed before checking.
+
+#### cf_validation()
+The function to validate calibration factor files. Parses and checks if the following variables are defined:
+* ro
+* go
+* bo
+Returns a boolean value if all of these exist or not. Formatting should not matter, as all whitespace is removed before checking.
+
+#### nd_validation()
+The function to validate Neutral Density (ND) filter files. Parses and checks if the following variables are defined:
+* ro
+* go
+* bo
+Returns a boolean value if all of these exist or not. Formatting should not matter, as all whitespace is removed before checking.
+
+#### rsp_validation()
+The function to validate calibration factor files. Parses and checks if the formatting matches the following:
+* A function definition per R,G,B value, where the function is defined below
+* Starts with a single integer 'n', whose value represents the order of the response function
+* n + 1 numeric values, representing the factor of each term in the function, decreasing
+    * Example: Input file:
+
+        `4 2.48363666666666 -2.57911666666665 1.00832766666665 0.0852399666666787 0.00191103299999811`
+
+        `4 2.60823999999999 -2.7528533333333 1.0657643333333 0.0769006000000161 0.0019504099999977`
+
+        `4 3.17448333333332 -3.61331666666663 1.40380333333329 0.0321496266666864 0.00287970333333048`
+
+    This first line translates to the function: Red f(x)= 2.48x^4 - 2.57x^3 + 1x^2 + 0.08x + 0
+
+#### formatRspAsFunction
+Not actually called by the app. Performs the function translation like in the rsp_validation() example above: ingests the rsp file, returns the result formatted.
+
+---
 ### upload_image_region.py
 This is a class for a creating region to insert into the application that has the ability to upload images to via drag and drop or a click to browse button.
 
 It is similar to the upload_file_region.py class, except that it stores a list of file paths to the various images that are uploaded instead of 1. The control for removing files from the list is handled in image_preview.py. The display of the image previews is handled by image_uploader.py.
-
+---
 ### image_uploader.py
 This class helps display the images in the list stored in the upload_image_region class object in a QScrollArea widget. It displays objects of image_preview.py class objects, which have the control for removing an image from the list.
-
+---
 ### image_preview.py
 This class is to create a visual preview of an uploaded image, and give it a remove button to remove itself from the uploaded list.
