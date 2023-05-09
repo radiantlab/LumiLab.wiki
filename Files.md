@@ -1,5 +1,6 @@
 # Files
 ## Notes on some files used to implement the application
+
 ---
 ### progress_window.py
 This is the class object that is created when the pipeline has enough info to send to Radiance. It creates a RadianceData object (see Radiance Pipeline submodule in Wiki sidebar) and fills it with the user input. It opens a window to show the progress of the process, and updates it over time.
@@ -14,6 +15,7 @@ This function creates a RadianceData class object and fills all the apprpriate a
 
 ##### update()
 This function updates the progress based on a Repeat_Timer, as it watches the Radiance ppeline output.
+
 
 ---
 ### upload_file_region.py
@@ -139,15 +141,59 @@ The function to validate calibration factor files. Parses and checks if the form
 #### formatRspAsFunction
 Not actually called by the app. Performs the function translation like in the rsp_validation() example above: ingests the rsp file, returns the result formatted.
 
+
 ---
 ### upload_image_region.py
 This is a class for a creating region to insert into the application that has the ability to upload images to via drag and drop or a click to browse button.
 
 It is similar to the upload_file_region.py class, except that it stores a list of file paths to the various images that are uploaded instead of 1. The control for removing files from the list is handled in image_preview.py. The display of the image previews is handled by image_uploader.py.
 
+The class stores the file paths of the uploaded file into the filePathLabel attribute, and sets the object's appropriate file path property in the main window through the validateFile() function.
+
+#### __init__( regionName, regionSize )
+* regionSize expects a numeric list in the format [regionWidth, regionHeight]
+    * default size is 128x128
+
+This function defines the widgets and sets file QPixmaps, and sets default flag values. The create() funcion is then called.
+
+#### create()
+This function uses the setObjectName function to apply names to the widgets. It also applies the specifed region size to the layout, passed in from __init__. Button click events are connected here. The function then sets the widget properties and initializes the layout.
+
+#### initRegionLayout()
+This function sets up the layout of the region object.
+
+#### dragEnterEvent( event )
+This is the drag event for when an entity is dragged over the region.
+
+#### dropEvent( event )
+This function occurs when a drug file that is accepted is dropped onto the region, after a mouse release event. It retrieves the filepath for each image and calls the fileUploadedEvent() function. It handles single or multiple images being uploaded at once.
+
+#### getFileNameFromPath( path )
+This function parses the filename path and extracts just the filename and type, used for displaying the file name to the user after they upload a file.
+
+#### browseFiles()
+This function opens the file dialog box so the user can select 1, multiple, or no images to upload. This is the event function for the region's browse button.
+
+#### fileUploadedEvent()
+This event function is for when an image(s) is uploaded. It appends the image file path to the list of uplaoded images in 'imagePaths' attribute. It then calls addImageToList( filename ) to add a visual preview to the image_uploader class object region.
+
+#### setWidgetVisibility()
+Logic to set the visibilty of object widgets based on flag values.
+
+#### setWidgetStyle()
+Uses the setProperty function to set attributes on region widgets based on flags, then applies styling based on the styles/upload_file_region_styles.css stylesheet.
+
+#### setWidgetStates()
+Sets the enabled property of region widgets based on the isEnabled flag. Also sets the setAcceptDrops property.
+
+#### setWidgetProperties()
+This function calls the setWidgetVisibility(), setWidgetStates(), and setWidgetStyling() functions to set the region's widget properties.
+
+
 ---
 ### image_uploader.py
 This class helps display the images in the list stored in the upload_image_region class object in a QScrollArea widget. It displays objects of image_preview.py class objects, which have the control for removing an image from the list.
+
 
 ---
 ### image_preview.py
