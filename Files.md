@@ -144,9 +144,11 @@ Not actually called by the app. Performs the function translation like in the rs
 This is a class for a creating region to insert into the application that has the ability to upload images to via drag and drop or a click to browse button.
 
 It is similar to the upload_file_region.py class, except that it stores a list of file paths to the various images that are uploaded instead of 1. The control for removing files from the list is handled in image_preview.py. The display of the image previews is handled by image_uploader.py.
+
 ---
 ### image_uploader.py
 This class helps display the images in the list stored in the upload_image_region class object in a QScrollArea widget. It displays objects of image_preview.py class objects, which have the control for removing an image from the list.
+
 ---
 ### image_preview.py
 This class is to create a visual preview of an uploaded image, and give it a remove button to remove itself from the uploaded list.
