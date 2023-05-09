@@ -9,6 +9,7 @@
 * [Libraries][Libraries]
 * [Sub-Module (Radiance Pipeline)][Sub-Module]
 * [Figma Design][Figma Design]
+* [Files][Files]
 
 # Step By Step Guide
 * [Uploading Images][Uploading Images]
@@ -27,3 +28,4 @@
 [MacOS]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/MacOS
 [Linux]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Linux
 [Exporting]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Exporting
+[Files]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Files
