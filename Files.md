@@ -194,6 +194,21 @@ This function calls the setWidgetVisibility(), setWidgetStates(), and setWidgetS
 ### image_uploader.py
 This class helps display the images in the list stored in the upload_image_region class object in a QScrollArea widget. It displays objects of image_preview.py class objects, which have the control for removing an image from the list.
 
+#### __init__()
+This function defines the widgets and sets up the QScrollArea widget. It updates its total image count. Initializes the imagePaths list.
+
+#### addImageToList( imagePath )
+This function creates an ImagePreview class object and adds it to the list. Updates the total image count, and updates the Radiance object paths attribute with updatePathsLDR().
+
+#### updateTotalImagesCount()
+This function retrives the number of images uploaded, and sets the toatl image count label.
+
+#### getTotalImageCount()
+This function counts how many images are uploaded.
+
+#### updatePathsLDR()
+This function updates the Radiance object 'paths_ldr' attribute. It sets that attribute to this class object's imagePaths list.
+
 
 ---
 ### image_preview.py
