@@ -181,7 +181,7 @@ This event function is for when an image(s) is uploaded. It appends the image fi
 Logic to set the visibilty of object widgets based on flag values.
 
 #### setWidgetStyle()
-Uses the setProperty function to set attributes on region widgets based on flags, then applies styling based on the styles/upload_file_region_styles.css stylesheet.
+Uses the setProperty function to set attributes on region widgets based on flags, then applies styling based on the styles/upload_image_region_styles.css stylesheet.
 
 #### setWidgetStates()
 Sets the enabled property of region widgets based on the isEnabled flag. Also sets the setAcceptDrops property.
@@ -213,3 +213,13 @@ This function updates the Radiance object 'paths_ldr' attribute. It sets that at
 ---
 ### image_preview.py
 This class is to create a visual preview of an uploaded image, and give it a remove button to remove itself from the uploaded list.
+
+#### __init__()
+This function defines the widgets and sets up the QPixmaps, buttons, and labels.
+
+#### removeSelf()
+This event function is for when the object's 'remove' button is clicked. It removes itself from the ImageUploader class object's imagePaths list, and then deletes itself from the layout.
+
+#### setWidgetStyle()
+This function applies styling based on the styles/image_preview_styles.css stylesheet.
+
