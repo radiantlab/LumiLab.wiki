@@ -1,5 +1,6 @@
 # Files
-## Notes on some files used to implement the application
+
+Notes on some files used to implement the application and their functions.
 
 ---
 ### progress_window.py
