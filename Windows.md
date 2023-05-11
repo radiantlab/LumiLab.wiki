@@ -1,7 +1,7 @@
 
 For Windows users, the app was bundled using PyInstaller.
 
-To use the HDRI Calibration Tool, clone the repository, and navigate to the following directory:
+To run the HDRI Calibration Tool, clone the repository, bundle with PyInstaller (see below), and then navigate to the following directory:
 ~\HDRICalibrationTool\dist\HDRICalibrationTool-windows\
 
 Here, you will find an executable called "HDRICalibrationTool-windows.exe". Double-click this to run, and the app should launch alongside a terminal window where output will be redirected. 
