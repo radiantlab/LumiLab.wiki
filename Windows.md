@@ -23,15 +23,18 @@ As of v0.9, Windows users must:
 First, ensure PyInstaller is installed via 'pip install PyInstaller'. See the 'Making Changes' page in the 'Step by Step Guide' section in the wiki for more info about additional Python modules required for bundling.
 
 To re-bundle the project with PyInstaller, navigate to the root directory /HDRICalibrationTool and open Python 3 terminal. Run the following  command:
+
 `PyInstaller ./HDRICalibrationTool-windows.spec`
+
 This should start the bundling process from the pre-built .spec file (PyInstaller bundle config).
+
 
 ### Making the .spec file
 If you need to make changes to the .spec file, you can do so by deleting the old .spec file to be replaced (or moving to a different directory), and then building from the command line. A new .spec file will be generated in this process, in addition to the app being bundled.
 
 * Use the '--add-data "[source];[destination]' flag for the files/directories to bundle.
 * Use the '-n "[Executable Name]"' flag to rename the resulting directory and executable. 
-* ***It's important to not include any space characters in this new name.***
+    * ***It's important to not include any space characters in this new name.***
 * Warning: using the '--onefile' flag can cause issues regarding source code file path references to resources.
 
 For Version 1.0.0, this was the command run to bundle and generate the current .spec file:
