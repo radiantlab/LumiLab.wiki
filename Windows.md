@@ -2,9 +2,9 @@
 For Windows users, the app was bundled using PyInstaller.
 
 To use the HDRI Calibration Tool, clone the repository, and navigate to the following directory:
-~\HDRICalibrationTool\dist\HDRICalibrationTool
+~\HDRICalibrationTool\dist\HDRICalibrationTool-windows\
 
-Here, you will find an executable called "HDRICalibrationTool.exe". Double-click this to run, and the app should launch alongside a terminal window where output will be redirected. 
+Here, you will find an executable called "HDRICalibrationTool-windows.exe". Double-click this to run, and the app should launch alongside a terminal window where output will be redirected. 
 
 
 ***
@@ -36,9 +36,12 @@ pyinstaller main.py --add-data "image_preview.py;." --add-data "image_uploader.p
 ## Windows-specific troubleshooting
 
 ### Application and console window closes with no error message
-You can check the 'temp' directory located at ~\HDRICalibrationTool\dist\HDRICalibrationTool\temp and look at the file sizes.
+You can check the 'temp' directory located at ~\HDRICalibrationTool\dist\HDRICalibrationTool\temp and look at the file sizes. If any are 0 Bytes, the step that creates that output has an issue.
 
 #### output9.hdr and output10.hdr both have a size of 0KB
 A common cause for this is that 'sed for windows' is not installed, or it's not on the system PATH. It's worth noting that after adding it to the PATH, restarting the computer may be necessary for it to be found on PATH.
 
-Ensure 'sed for windows' is on the system PATH. The default install location is something like 'C:\Program Files (x86)\GnuWin32', and I added the direcotry 'C:\Program Files (x86)\GnuWin32\bin' to my PATH so that 'sed.exe' inside of the \bin folder could be found
+Ensure 'sed for windows' is on the system PATH. The default install location is something like 'C:\Program Files (x86)\GnuWin32', and I added the directory 'C:\Program Files (x86)\GnuWin32\bin' to my PATH so that 'sed.exe' inside of the \bin folder could be found
+
+### After using PyInstaller to rebundle the app after changes, the terminal closes and the app won't open
+You can open command prompt or powershell in the directory of the .exe file, and run it from command prompt. The error the app outputs before instantly closing will now print to the terminal window and you can read the error.
