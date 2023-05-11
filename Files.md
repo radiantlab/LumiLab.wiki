@@ -86,7 +86,7 @@ Sets the enabled property of region widgets based on the isEnabled flag. Also se
 This function calls the setWidgetVisibility(), setWidgetStates(), and setWidgetStyling() functions to set the region's widget properties.
 
 #### validateFile()
-This function performs basic validation on the uploaded file. Based on the object name used to denote the tyoe of file the region is for, it calls the appropriate file validation function. If it returns true, the MainWindow object's pipeline object fills the appropriate filePath attribute.
+This function performs basic validation on the uploaded file. Based on the object name used to denote the tyoe of file the region is for, it calls the appropriate file validation function. If it returns true, the MainWindow object's Radiance data variables are filled with the appropriate filePath attribute.
 
 #### vc_validation()
 The function to validate vignetting correction files. Parses and checks if the following variables are defined:
