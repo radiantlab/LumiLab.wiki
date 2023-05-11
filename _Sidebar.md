@@ -16,6 +16,7 @@
 * [Uploading Calibration Files][Uploading Calibration Files]
 * [Adjusting Camera Settings][Adjusting Camera Settings]
 * [Exporting][Exporting]
+* [Making Changes][Making Changes]
 
 [Home]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki
 [Uploading Images]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Uploading-Images
@@ -29,3 +30,4 @@
 [Linux]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Linux
 [Exporting]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Exporting
 [Files]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Files
+[Making Changes]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/MakingChanges
