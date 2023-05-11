@@ -42,6 +42,7 @@ For Version 1.0.0, this was the command run to bundle and generate the current .
 pyinstaller main.py --add-data "src/user_interface/image_preview.py;src/user_interface/image_preview.py" --add-data "src/user_interface/image_uploader.py;src/user_interface/image_uploader.py" --add-data "src/user_interface/ui_main.py;src/user_interface/ui_main.py" --add-data "src/user_interface/upload_file_region.py;src/user_interface/upload_file_region.py" --add-data "src/user_interface/upload_image_region.py;src/user_interface/upload_image_region.py" --add-data "src/assets;src/assets" --add-data "src/styles;src/styles" --add-data "src/progress_window.py;src/progress_window.py" --add-data "submodules/radiance_pipeline;submodules/radiance_pipeline" --distpath "$(python -c "import os, sys; print(os.path.dirname(os.path.abspath(sys.argv[0])))")/dist-windows/dist" --workpath "$(python -c "import os, sys; print(os.path.dirname(os.path.abspath(sys.argv[0])))")/dist-windows/build" -n "HDRICalibrationTool-windows"
 ```
 
+You can ignore the 'build' directory generated upon bundling. Use the executable found in the 'dist' directory.
 
 ***
 ## Windows-specific troubleshooting
