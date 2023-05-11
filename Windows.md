@@ -20,15 +20,23 @@ As of v0.9, Windows users must:
 ***
 ## Bundling with PyInstaller
 
-First, ensure PyInstaller is installed via 'pip install PyInstaller'.
+First, ensure PyInstaller is installed via 'pip install PyInstaller'. See the 'Making Changes' page in the 'Step by Step Guide' section in the wiki for more info about additional Python modules required for bundling.
 
-To re-bundle the project with PyInstaller, use the '--add-data "[source];[destination]' flag for the files/directories to bundle.
-Use the '-n "[Executable Name]"' flag to rename the resulting directory and executable. 
-***It's important to not include any space characters in this new name.***
+To re-bundle the project with PyInstaller, navigate to the root directory /HDRICalibrationTool and open Python 3 terminal. Run the following  command:
+`PyInstaller ./HDRICalibrationTool-windows.spec`
+This should start the bundling process from the pre-built .spec file (PyInstaller bundle config).
 
-For Version 0.9, this was the command run:
+### Making the .spec file
+If you need to make changes to the .spec file, you can do so by deleting the old .spec file to be replaced (or moving to a different directory), and then building from the command line. A new .spec file will be generated in this process, in addition to the app being bundled.
+
+* Use the '--add-data "[source];[destination]' flag for the files/directories to bundle.
+* Use the '-n "[Executable Name]"' flag to rename the resulting directory and executable. 
+* ***It's important to not include any space characters in this new name.***
+* Warning: using the '--onefile' flag can cause issues regarding source code file path references to resources.
+
+For Version 1.0.0, this was the command run to bundle and generate the current .spec file:
 ```
-pyinstaller main.py --add-data "image_preview.py;." --add-data "image_uploader.py;." --add-data "progress_window.py;." --add-data "ui_main.py;." --add-data "upload_file_region.py;." --add-data "upload_image_region.py;." --add-data "assets;assets" --add-data "radiance_pipeline;radiance_pipeline" --add-data "styles;styles" --hidden-import shiboken2.shiboken2 -n "HDRICalibrationTool"
+pyinstaller main.py --add-data "src/user_interface/image_preview.py;src/user_interface/image_preview.py" --add-data "src/user_interface/image_uploader.py;src/user_interface/image_uploader.py" --add-data "src/user_interface/ui_main.py;src/user_interface/ui_main.py" --add-data "src/user_interface/upload_file_region.py;src/user_interface/upload_file_region.py" --add-data "src/user_interface/upload_image_region.py;src/user_interface/upload_image_region.py" --add-data "src/assets;src/assets" --add-data "src/styles;src/styles" --add-data "src/progress_window.py;src/progress_window.py" --add-data "submodules/radiance_pipeline;submodules/radiance_pipeline" --distpath "$(python -c "import os, sys; print(os.path.dirname(os.path.abspath(sys.argv[0])))")/dist-windows/dist" --workpath "$(python -c "import os, sys; print(os.path.dirname(os.path.abspath(sys.argv[0])))")/dist-windows/build" -n "HDRICalibrationTool-windows"
 ```
 
 
