@@ -1,1 +1,6 @@
-[placeholder]
+On the "Upload Images" page of the app, there is a region at the top to drag and drop image files onto to upload. Alternatively, you can click the "Browse" button to upload images.
+
+Either method accepts multiple images to be uploaded at a time.
+* Uploading a large number of files at a time may cause the program to hang-- please wait a few seconds for the images to load into the application.
+
+Each image uploaded displays the file name, and displays a small image preview. You can remove any image you have uploaded by clicking on the "Remove" button.
