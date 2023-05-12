@@ -16,8 +16,8 @@
 * [Uploading Calibration Files][Uploading Calibration Files]
 * [Adjusting Camera Settings][Adjusting Camera Settings]
 * [Exporting][Exporting]
-* [Making Changes][Making Changes]
 * [Where is my HDR image?][HDR-Output-Location]
+* [Making Changes][Making Changes]
 
 [Home]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki
 [Uploading Images]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Uploading-Images
