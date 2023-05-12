@@ -27,7 +27,7 @@ While other HDR image merge apps exist, they do not calibrate the image accordin
 ## Tech Stack
 
 - Python 3.11.1
-- Front end: QT6
+- Front end: PySide6, PyQt6
 - Back end: Radiance, HDRGen
 
 ***
