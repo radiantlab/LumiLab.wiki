@@ -61,19 +61,19 @@ https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-e
 
 ## Creating your virtual environment
 
-Using Python 3 (recommended version 3.11.1), navigate to the root of the cloned repository (ex: C:\Users\UserName\Desktop\HDRICalibrationTool\) and run the following command:
+Using Windows the Command Prompt or PowerShell terminal, navigate to the root of the cloned repository (ex: C:\Users\UserName\Desktop\HDRICalibrationTool\) and run the following command:
 
 `py -m venv env`
 
-This will create a virtual environment called 'env' in the directory your Python is running.
+This will create a virtual environment called 'env' in the current directory the terminal is running.
 
-Next, to enter (Python calls this 'activate') your virtual environment, run the following command:
+Next, to enter (or 'activate', as Python calls it) your virtual environment, run the following command:
 
 `.\env\Scripts\activate`
 
-To double-check you are in your virtual environment at this point, you can run the command `where python` to see that you are in the 'env' directory.
+To double-check you are in your virtual environment at this point, you can run the command `where python` in your terminal to see that you are in the 'env' directory.
 
-To leave the virtual environment 'env', run the command `deactivate` in Python.
+To leave the virtual environment 'env', run the command `deactivate` in your Windows terminal.
 
 Creating a virtual environment installs the Python package installer 'pip' for you. This will be necessary to install the dependencies as described in the next section.
 
@@ -92,8 +92,6 @@ This should start installing all of the modules we've specified in requirements.
 
 ***
 # Bundling with PyInstaller (Creating an executable to run)
-
-See the 'Making Changes' page in the 'Step by Step Guide' section in the wiki for more info about additional Python modules required for bundling.
 
 To bundle the project with PyInstaller, navigate to the root directory /HDRICalibrationTool and open your Python 3.11.1 terminal, and reactivate your virtual environment you created earlier (see 'Create Your Virtual Environment' section above). Run the following command:
 
