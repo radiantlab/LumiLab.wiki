@@ -83,6 +83,11 @@ Sets the enabled property of region widgets based on the isEnabled flag. Also se
 #### setWidgetProperties()
 This function calls the setWidgetVisibility(), setWidgetStates(), and setWidgetStyling() functions to set the region's widget properties.
 
+#### getFileType()
+This function returns the type of file the region is used for as a string. Does NOT return the file extension (.cal, .rsp, .txt, etc.).
+
+For example, for a file region used for uploading a vignetting calibration file, it will return "Vignetting".
+
 #### validateFile()
 This function performs basic validation on the uploaded file. Based on the object name used to denote the tyoe of file the region is for, it calls the appropriate file validation function. If it returns true, the MainWindow object's Radiance data variables are filled with the appropriate filePath attribute.
 
@@ -138,8 +143,13 @@ The function to validate camera factor files. Parses and checks if the formattin
 
     This first line translates to the function: Red f(x)= 2.48x^4 - 2.57x^3 + 1x^2 + 0.08x^1 + 0x^0
 
-#### formatRspAsFunction
-Not actually called by the app. Performs the function translation like in the rsp_validation() example above: ingests the rsp file, returns the result formatted.
+#### formatRspAsFunction( tokenizedList)
+Not actually called by the app. Performs the function translation like in the rsp_validation() example above: ingests the passed-in tokenized list, returns the result formatted.
+
+#### clearMainWindowObjFilePath()
+Checks which fileType the region is using getFileType(), and clears the correct MainWindow object path to empty string "".
+
+For example, in the case the upload region is for uploading a Vignetting calibration file, the 'path_vignetting' attribute in ui_main.py class object will be cleared to "".
 
 
 ---
