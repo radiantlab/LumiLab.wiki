@@ -7,9 +7,6 @@ To read more about the process of generating an HDR image from LDR image input, 
 To read more about how our application interacts with Radiance (Back-End), please visit the page [here](https://github.com/zimmermannliam/radiance_pipeline/wiki). 
 
 
-
-
-
 ***
 ## Motivation
 
@@ -25,6 +22,13 @@ Our tool serves as a user-friendly GUI that runs a pipeline of Radiance commands
 Our tool is fully open-source and free to use. It performs HDR image merging according to the validated process outlined in [0]. In addition, it has been user tested by 3 user evaluation studies, with volunteers ranging from graduate students in the field, familiar with this process, to undergraduate students who were brand new to this scope. With their input, we were able to adjust our design to be clear and simple to use for many.
 
 While other HDR image merge apps exist, they do not calibrate the image according to the camera settings. HDR cameras do, but those require expensive specialized equipment. Our tool is unique in that it is a free way to get HDR images through a verified rendering process.
+
+***
+## Tech Stack
+
+- Python 3.11.1
+- Front end: QT6
+- Back end: Radiance, HDRGen
 
 ***
 ## Architecture
