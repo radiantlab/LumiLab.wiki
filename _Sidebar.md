@@ -1,5 +1,5 @@
 * [Home][Home]
-# Installation
+# Install and Run
 * [Windows][Windows-Installation-Guide-and-Troubleshooting]
 * [MacOS][MacOS]
 * [Linux][Linux]
