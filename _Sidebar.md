@@ -30,6 +30,6 @@
 [MacOS]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/MacOS
 [Linux]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Linux
 [Exporting]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Exporting
-[Files-and-Functions]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Files
+[Files-and-Functions]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Files-and-Functions
 [Making Changes]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/MakingChanges
 [HDR-Output-Location]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/HDR-Output-Location
