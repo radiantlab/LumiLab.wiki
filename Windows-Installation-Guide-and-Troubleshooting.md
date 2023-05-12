@@ -37,7 +37,7 @@ As of v1.0.0, Windows users must have:
 
 
 ***
-# Cloning the repository
+# 1. Cloning the repository
 
 See the official GitHub documentation for cloning a repository here:
 
@@ -52,7 +52,7 @@ After cloining our repository, you should have a directory somewhere on your mac
 Alternatively, you could download a .zip of our repository, in the same "Code" drop-down menu where you get the URL to clone the repository.
 
 
-## Cloning the radiance_pipeline submodule
+## 1a. Cloning the radiance_pipeline submodule
 Our app is separated into a frontend interface (this HDRICalibrationTool repository) and a backend that hooks into Radiance (see: https://github.com/zimmermannliam/radiance_pipeline).
 
 **You will need to also obtain the submodule files to successfully build and run our application.**
@@ -76,7 +76,7 @@ Using this command, this repository, along with the radiance_pipeline repository
 
 
 ***
-# Setting up the environment
+# 2. Setting up the environment
 
 This app uses Python 3's built-in virtual environment library 'venv'. It is recommended to build our app in a virtual environment so that you can ensure the app will run as tested.
 
@@ -84,7 +84,7 @@ This is a brief tutorial, and for more information see the official Python docs 
 https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/
 
 
-## Creating your virtual environment
+## 2a. Creating your virtual environment
 
 Using Windows the Command Prompt or PowerShell terminal, navigate to the root of the cloned repository **[^1]** (ex: C:\Users\UserName\Desktop\HDRICalibrationTool\) and run the following command:
 
@@ -104,7 +104,7 @@ Creating a virtual environment installs the Python package installer 'pip' for y
 
 **[^1]: A nice shortcut I like to do on Windows is type in 'cmd' (or, 'powershell' works too) into the search bar of the Windows File Explorer in the directory I want to open a Command Prompt terminal in.**
 
-## Installing dependencies
+## 2b. Installing dependencies
 
 Now, we can install the dependencies that the app needs to run. All of the minimum modules are already listed and stored in a .txt file in the root directory at \HDRICalibrationTool\requirements.txt.
 
@@ -117,7 +117,7 @@ This should start installing all of the modules we've specified in requirements.
 
 
 ***
-# Bundling with PyInstaller (Creating an executable to run)
+# 3 Bundling with PyInstaller (Creating an executable to run)
 
 To bundle the project with PyInstaller, navigate to the root directory /HDRICalibrationTool and open your Python 3.11.1 terminal, and reactivate your virtual environment you created earlier (see 'Create Your Virtual Environment' section above). Run the following command:
 
@@ -132,7 +132,7 @@ If you have previously bundled the app, a prompt to overwrite the directory will
 ---
 
 
-## Recreating the .spec file
+## 3a. Recreating the .spec file
 If you need to make changes to the .spec file, you can do so by deleting the old .spec file to be replaced (or moving to a different directory), and then building from the command line. A new .spec file will be generated in this process, in addition to the app being bundled.
 
 * Use the '--add-data "[source];[destination]' flag for the files/directories to bundle.
