@@ -104,8 +104,9 @@ This should start the bundling process from the pre-built .spec file (PyInstalle
 
 If you have previously bundled the app, a prompt to overwrite the directory will be appear in the Python terminal-- type 'y' to do so and re-bundle the app after any changes are made for the changes to be reflected in the executable.
 
-**Now, you can navigate to ~\HDRICalibrationTool\dist\HDRICalibrationTool-windows\ and run the HDRICalibrationTool-windows.exe to start the app!**
-
+---
+***At this point, you can navigate to ~\HDRICalibrationTool\dist\HDRICalibrationTool-windows\ and run the HDRICalibrationTool-windows.exe to start the app!***
+---
 
 
 ## Recreating the .spec file
