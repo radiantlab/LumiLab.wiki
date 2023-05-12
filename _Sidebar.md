@@ -1,6 +1,6 @@
 * [Home][Home]
 # Installation
-* [Windows][Windows]
+* [Windows][Windows-Installation-Guide-and-Troubleshooting]
 * [MacOS][MacOS]
 * [Linux][Linux]
 
@@ -25,7 +25,7 @@
 [Libraries]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Libraries
 [Sub-Module]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Sub-Module-(Radiance-Pipeline)
 [Figma Design]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Figma-Design
-[Windows]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Windows
+[Windows-Installation-Guide-and-Troubleshooting]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Windows-Installation-Guide-and-Troubleshooting
 [MacOS]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/MacOS
 [Linux]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Linux
 [Exporting]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Exporting
