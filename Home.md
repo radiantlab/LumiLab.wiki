@@ -26,6 +26,10 @@ Our tool is fully open-source and free to use. It performs HDR image merging acc
 
 While other HDR image merge apps exist, they do not calibrate the image according to the camera settings. HDR cameras do, but those require expensive specialized equipment. Our tool is unique in that it is a free way to get HDR images through a verified rendering process.
 
+***
+## Architecture
+
+![HDRI Calibration tool architecture diagram](https://i.ibb.co/WfRyF7J/cs463arch.png)
 
 ***
 ## Contact Information
