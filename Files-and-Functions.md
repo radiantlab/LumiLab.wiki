@@ -1,5 +1,3 @@
-# Files
-
 Notes on some files used to implement the application and their functions.
 
 ---
