@@ -73,7 +73,7 @@ Next, to enter (or 'activate', as Python calls it) your virtual environment, run
 
 `.\env\Scripts\activate`
 
-To double-check you are in your virtual environment at this point, you can run the command `where python` in your terminal to see that you are in the 'env' directory.
+To double-check you are in your virtual environment at this point, you should now see '(env)' in your terminal before your current working directory path.
 
 To leave the virtual environment 'env', run the command `deactivate` in your Windows terminal.
 
