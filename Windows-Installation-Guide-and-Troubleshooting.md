@@ -20,6 +20,7 @@ Here, you will find an executable called "HDRICalibrationTool-windows.exe". Doub
 # ***[IMPORTANT]*** Prerequisites for use
 
 As of v1.0.0, Windows users must have:
+* Git must be installed so you can clone our source code repository
 * sed for windows must be installed and on PATH
     * Download here: https://gnuwin32.sourceforge.net/packages/sed.htm
 * Radiance must be installed and on the PATH
@@ -49,6 +50,28 @@ After cloining our repository, you should have a directory somewhere on your mac
 ***Note: Any directory that is a parent to the tool's cloned repository must **not** contain any space characters.***
 
 Alternatively, you could download a .zip of our repository, in the same "Code" drop-down menu where you get the URL to clone the repository.
+
+
+## Cloning the radiance_pipeline submodule
+Our app is separated into a frontend interface (this HDRICalibrationTool repository) and a backend that hooks into Radiance (see: https://github.com/zimmermannliam/radiance_pipeline).
+
+**You will need to also obtain the submodule files to successfully build and run our application.**
+
+If you have already cloned our repository, you can open a terminal and type the following command (assuming Git is installed):
+
+`git submodule init`
+
+Followed by this command:
+
+`git submodule update`
+
+You can check the directory at '~\HDRICalibrationTool\submodules\radiance_pipeline\' to see if is empty (bad) or if there are files in it (good).
+
+Alternatively, if you have yet to clone our repository yet, you can get both in one 'git clone' step using the following command:
+
+`git clone --recursive https://github.com/thisRepo.git FOLDER_NAME`
+
+Using this command, this repository, along with the radiance_pipeline repository will be cloned into FOLDER_NAME destination directory on your machine.
 
 
 
