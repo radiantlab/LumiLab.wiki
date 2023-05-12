@@ -48,6 +48,8 @@ After cloining our repository, you should have a directory somewhere on your mac
 
 ***Note: Any directory that is a parent to the tool's cloned repository must **not** contain any space characters.***
 
+Alternatively, you could download a .zip of our repository, in the same "Code" drop-down menu where you get the URL to clone the repository.
+
 
 
 ***
@@ -61,7 +63,7 @@ https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-e
 
 ## Creating your virtual environment
 
-Using Windows the Command Prompt or PowerShell terminal, navigate to the root of the cloned repository (ex: C:\Users\UserName\Desktop\HDRICalibrationTool\) and run the following command:
+Using Windows the Command Prompt or PowerShell terminal, navigate to the root of the cloned repository **[^1]** (ex: C:\Users\UserName\Desktop\HDRICalibrationTool\) and run the following command:
 
 `py -m venv env`
 
@@ -77,6 +79,7 @@ To leave the virtual environment 'env', run the command `deactivate` in your Win
 
 Creating a virtual environment installs the Python package installer 'pip' for you. This will be necessary to install the dependencies as described in the next section.
 
+**[^1]: A nice shortcut I like to do on Windows is type in 'cmd' (or, 'powershell' works too) into the search bar of the Windows File Explorer in the directory I want to open a Command Prompt terminal in.**
 
 ## Installing dependencies
 
