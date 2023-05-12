@@ -1,6 +1,5 @@
 
 
-For Windows users, this app was bundled using PyInstaller.
 
 This page will guide you to running our application starting from cloning the repository.
 
@@ -21,11 +20,15 @@ Here, you will find an executable called "HDRICalibrationTool-windows.exe". Doub
 # ***[IMPORTANT]*** Prerequisites for use
 
 As of v1.0.0, Windows users must have:
-* sed for windows must be installed and on PATH (see: https://gnuwin32.sourceforge.net/packages/sed.htm)
+* sed for windows must be installed and on PATH
+    * Download here: https://gnuwin32.sourceforge.net/packages/sed.htm
 * Radiance must be installed and on the PATH
-* HDRgen must be installed and on the PATH (see: http://anyhere.com/)
+    * Download here: https://floyd.lbl.gov/radiance/framed.html
+* HDRgen must be installed and on the PATH
+    * Windows release here: http://anyhere.com/
 * Python 3 installed and on PATH
-    * Python 3.11.1 highly recommended (app is tested with this version)-- minimum Python version that is compatible with all modules unknown.
+    * Python 3.11.1 highly recommended (v1.0.0 of our app is tested with this version)-- minimum Python version that is compatible with all modules unknown.
+        * Download version 3.11.1 on this page (scroll down a bit): https://www.python.org/downloads/release/python-3111/
 * To build an executable to run the application, certain Python modules are required. See the 'requirements.txt' file in the root directory of the repository for a list; see the 'Installing Dependencies' section below for a tutorial in automatically installing those modules to a Python virtual environment.
 
 ***Note: Any directory that is a parent to the tool's cloned repository must **not** contain any space characters.***
@@ -36,9 +39,12 @@ As of v1.0.0, Windows users must have:
 # Cloning the repository
 
 See the official GitHub documentation for cloning a repository here:
+
 https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository#cloning-a-repository
 
 They have nice image examples to show you how to get our code.
+
+After cloining our repository, you should have a directory somewhere on your machine called '\HDRICalibrationTool'. This is the root-level directory of the app repository.
 
 ***Note: Any directory that is a parent to the tool's cloned repository must **not** contain any space characters.***
 
@@ -55,7 +61,7 @@ https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-e
 
 ## Creating your virtual environment
 
-Using Python 3 (recommended version 3.11.1), navigate to the cloned repository (ex: C:\users\user\desktop\HDRICalibrationTool\) and run the following command:
+Using Python 3 (recommended version 3.11.1), navigate to the root of the cloned repository (ex: C:\Users\UserName\Desktop\HDRICalibrationTool\) and run the following command:
 
 `py -m venv env`
 
