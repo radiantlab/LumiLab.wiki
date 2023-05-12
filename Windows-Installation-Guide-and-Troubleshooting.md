@@ -131,6 +131,12 @@ You can ignore the 'build' directory generated upon bundling. Use the executable
 Here are some issues and potential solutions we came up with while developing the application.
 
 
+## Radiance/HDRGen/Python/sed not found
+Ensure these apps are all on your PATH (see: https://learn.microsoft.com/en-us/previous-versions/office/developer/sharepoint-2010/ee537574(v=office.14))
+
+### My apps are on my PATH and still getting an error
+Restart your machine after adding to PATH.
+
 ## Application and console window closes with no error message
 You can check the 'temp' directory located at ~\HDRICalibrationTool\dist\HDRICalibrationTool\temp and look at the file sizes. If any are 0 Bytes, the step that creates that output has an issue.
 
