@@ -21,6 +21,8 @@ Here, you will find an executable called "HDRICalibrationTool-windows.exe". Doub
 
 As of v1.0.0, Windows users must have:
 * Git must be installed so you can clone our source code repository
+    * Download here: https://git-scm.com/downloads
+    * I like using a git GUI interface like Fork (see: https://git-fork.com/)
 * sed for windows must be installed and on PATH
     * Download here: https://gnuwin32.sourceforge.net/packages/sed.htm
 * Radiance must be installed and on the PATH
