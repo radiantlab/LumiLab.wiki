@@ -1,20 +1,36 @@
 Notes on some files used to implement the application and their functions.
 
+
 ---
 ### progress_window.py
-This is the class object that is created when the pipeline has enough info to send to Radiance. It creates a RadianceData object (see Radiance Pipeline submodule in Wiki sidebar) and fills it with the user input. It opens a window to show the progress of the process, and updates it over time.
+This is the class object that is created when the pipeline has enough info to send to Radiance, and is created when the MainWindow "GO" button is clicked. It creates a RadianceData object (see Radiance Pipeline submodule in Wiki sidebar) and fills it with the user input. It opens a window to show the progress of the process, and updates it over time.
 
 #### __init__( MainWindow )
-This function initializes the QProgressBar widget, and creates the window. It also calls the startRadiancePipeline() function.
+This function creates the widgets and sets their styling and properties. It then calls the startRadiancePipeline() function. It creates a QTimer that calls the updateProgress() function every 1 second.
 
-#### on_count_changed( value )
-This event function calls the setValue function on the progress bar to update the value of the progress.
+#### cancelPipeline()
+This event function is called when the cancelButton is clicked. It sets the button text to "Cancelling..." to imply that the cancellation of the active pipeline may not be instantaneous, as the current step must finish first. The cancellation gets "queued" after the current pipeline step. It calls the cancel_pipeline() function in radiance_pipeline.py and sets the statusLabel text.
+
+#### updateProgress()
+This function is called from a QTimer every 1 second, and updates the progressBar value, which it retrieves from the radiance_pipeline thread. When the progress reaches 100, or the pipeline gets cancelled, it stops the QTimer which calls update(), and sets the proper styling.
 
 #### startRadiancePipeline( MainWindow )
-This function creates a RadianceData class object and fills all the apprpriate attributes given the user-uploaded input. It starts a Thread.
+This function creates a RadianceData class object and fills all the apprpriate attributes given the user-uploaded input. It starts a Thread to begin the Radiance pipeline.
 
-##### update()
-This function updates the progress based on a Repeat_Timer, as it watches the Radiance pipeline output.
+#### closeWindow()
+This function closes the ProgressWindow window.
+
+#### setWidgetProperties()
+This function calls the setWidgetVisibility(), setWidgetStates(), and setWidgetStyling() functions to set the region's widget properties.
+
+#### setWidgetVisibility()
+Logic to set the visibilty of object widgets based on flag values.
+
+#### setWidgetStates()
+Sets the enabled states of the widgets.
+
+#### setWidgetStyle()
+Uses the setProperty function to set attributes on region widgets based on flags, then applies styling based on the styles/progress_window_styles.css stylesheet.
 
 
 ---
