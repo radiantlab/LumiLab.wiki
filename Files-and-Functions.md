@@ -37,7 +37,6 @@ Uses the setProperty function to set attributes on region widgets based on flags
 
 ## User Interface Files
 
----
 ### src/user_interface/upload_file_region.py
 This is a class for a creating region to insert into the application that has the ability to upload a single file to via drag and drop or a click-to-browse button. 
 
