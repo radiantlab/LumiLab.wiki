@@ -26,7 +26,7 @@ As of v1.0.0, Windows users must have:
 * Radiance must be installed and on the PATH
     * Download here: https://floyd.lbl.gov/radiance/framed.html
 * HDRgen must be installed and on the PATH
-    * Windows release here: http://anyhere.com/
+    * Windows release here: http://anyhere.com/#:~:text=Unsupported%20command%2Dline%20HDR%20image%20builder%20for%20Windows
 * Python 3 installed and on PATH
     * Python 3.11.1 highly recommended (v1.0.0 of our app is tested with this version)-- minimum Python version that is compatible with all modules unknown.
         * Download version 3.11.1 on this page (scroll down a bit): https://www.python.org/downloads/release/python-3111/
