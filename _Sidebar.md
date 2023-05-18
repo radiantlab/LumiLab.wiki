@@ -34,6 +34,10 @@
 
 [Exporting]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Exporting
 
+* [Formatting Calibration Files][Formatting Calibration Files]
+
+[Formatting Calibration Files]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Formatting-Calibration-Files
+
 * [Where is my HDR image?][HDR-Output-Location]
 
 [HDR-Output-Location]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/HDR-Output-Location
