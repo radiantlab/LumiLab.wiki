@@ -112,7 +112,7 @@ Now, we can install the dependencies that the app needs to run. All of the minim
 
 To easily have Python automatically install these specific modules and the specific versions we tested on, run the following command ***while you are inside of your Python 3.11.1 virtual environment you created above*** (so activate your virtual environment if you deactivated it earlier):
 
-`py -m pip install -r requirements.txt`
+`python3.11.1 -m pip install -r requirements.txt`
 
 This should start installing all of the modules we've specified in requirements.txt, and from there you can bundle the app with PyInstaller, which was just installed for you.
 
