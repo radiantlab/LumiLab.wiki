@@ -29,8 +29,8 @@ As of v1.0.0, Windows users must have:
     * Download here: https://floyd.lbl.gov/radiance/framed.html
 * HDRgen must be installed and on the PATH
     * Windows release here: http://anyhere.com/#:~:text=Unsupported%20command%2Dline%20HDR%20image%20builder%20for%20Windows
-* Python 3 installed and on PATH
-    * Python 3.11.1 highly recommended (v1.0.0 of our app is tested with this version)-- minimum Python version that is compatible with all modules unknown.
+* Python 3.11.1 installed and on PATH
+    * Python 3.11.1 required (v1.0.0 of our app is tested with this version).
         * Download version 3.11.1 on this page (scroll down a bit): https://www.python.org/downloads/release/python-3111/
 * To build an executable to run the application, certain Python modules are required. See the 'requirements.txt' file in the root directory of the repository for a list; see the 'Installing Dependencies' section below for a tutorial in automatically installing those modules to a Python virtual environment.
 
@@ -90,9 +90,9 @@ https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-e
 
 Using Windows the Command Prompt or PowerShell terminal, navigate to the root of the cloned repository **[^1]** (ex: C:\Users\UserName\Desktop\HDRICalibrationTool\) and run the following command:
 
-`py -m venv env`
+`python3.11.1 -m venv env`
 
-This will create a virtual environment called 'env' in the current directory the terminal is running.
+This will create a virtual environment called 'env' in the current directory the terminal is running using the specific 3.11.1 version of Python.
 
 Next, to enter (or 'activate', as Python calls it) your virtual environment, run the following command:
 
