@@ -28,7 +28,7 @@ A valid Fisheye Correction calibration file has the following variable definitio
 * bo
 * rad(r)
 
-### Camera Factor
+### Calibration Factor
 A valid Camera Factor calibration file has the following variable definitions:
 * ro
 * go
