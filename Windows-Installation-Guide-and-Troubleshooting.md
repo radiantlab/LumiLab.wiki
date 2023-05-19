@@ -144,10 +144,10 @@ If you need to make changes to the .spec file, you can do so by deleting the old
 
 For Version 1.0.0, this was the command run to bundle and generate the current .spec file:
 ```
-pyinstaller main.py --add-data "src/user_interface/image_preview.py;src/user_interface/image_preview.py" --add-data "src/user_interface/image_uploader.py;src/user_interface/image_uploader.py" --add-data "src/user_interface/ui_main.py;src/user_interface/ui_main.py" --add-data "src/user_interface/upload_file_region.py;src/user_interface/upload_file_region.py" --add-data "src/user_interface/upload_image_region.py;src/user_interface/upload_image_region.py" --add-data "src/assets;src/assets" --add-data "src/styles;src/styles" --add-data "src/progress_window.py;src/progress_window.py" --add-data "submodules/radiance_pipeline;submodules/radiance_pipeline" -n "HDRICalibrationTool-windows"
+pyinstaller main.py -n "HDRICalibrationTool-windows" --add-data "src;src" --add-data "submodules/radiance_pipeline;submodules/radiance_pipeline" --clean --noconfirm --onefile --distpath ./
 ```
 
-You can ignore the 'build' directory generated upon bundling. Use the executable found in the 'dist' directory.
+You can ignore the 'build' directory generated upon bundling.
 
 
 
