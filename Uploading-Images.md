@@ -8,4 +8,8 @@ Please note:
 
 Each image uploaded displays the file name, and displays a small image preview. You can remove any image you have uploaded by clicking on the "Remove" button.
 
+The total number of images currently uploaded is displayed at the bottom left of the page.
+
+Uploaded image paths are not cached across sessions.
+
 ![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/a5c339eb-2ccf-4ec2-b3ac-e5d3b4b1061c)
