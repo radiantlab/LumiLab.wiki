@@ -90,9 +90,9 @@ https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-e
 
 Using Windows the Command Prompt or PowerShell terminal, navigate to the root of the cloned repository **[^1]** (ex: C:\Users\UserName\Desktop\HDRICalibrationTool\) and run the following command:
 
-`python3.11.1 -m venv env`
+`C:\Python311\Python -m venv env`
 
-This will create a virtual environment called 'env' in the current directory the terminal is running using the specific 3.11.1 version of Python.
+This will create a virtual environment called 'env' in the current directory the terminal is running using the specific 3.11 version of Python.
 
 Next, to enter (or 'activate', as Python calls it) your virtual environment, run the following command:
 
