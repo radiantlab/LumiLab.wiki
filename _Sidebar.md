@@ -22,13 +22,13 @@
 
 [Uploading Images]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Uploading-Images
 
-* [Uploading Calibration Files][Uploading Calibration Files]
-
-[Uploading Calibration Files]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Uploading-Calibration-Files
-
 * [Adjusting Camera Settings][Adjusting Camera Settings]
 
 [Adjusting Camera Settings]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Adjusting-Camera-Settings
+
+* [Uploading Calibration Files][Uploading Calibration Files]
+
+[Uploading Calibration Files]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Uploading-Calibration-Files
 
 * [Exporting][Exporting]
 
