@@ -30,6 +30,10 @@
 
 [Uploading Calibration Files]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Uploading-Calibration-Files
 
+* [Running the Pipeline][Running the Pipeline]
+
+[Running the Pipeline]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Running-the-Pipeline
+
 * [Exporting][Exporting]
 
 [Exporting]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Exporting
