@@ -65,3 +65,7 @@
 * [Files and Functions][Files-and-Functions]
 
 [Files-and-Functions]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Files-and-Functions
+
+* [Repo File Structure][Repo-File-Structure]
+
+[Repo-File-Structure]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Repo-File-Structure
