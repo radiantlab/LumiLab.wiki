@@ -3,6 +3,9 @@ See the ~\HDRICalibrationTool\examples directory for example inputs of LDR image
 Below is a brief explanation of the example parameter formatting that the application's basic file validation looks for. The pipeline process will be blocked until all inputs are valid and formatted correctly.
 
 
+***[NOTICE] As of version 1.0.0, all calibration files must not contain any variables that are not defined***
+
+
 ---
 ## Calibration Files
 All app validation removes whitespace before checking for file validity, so don't worry about spaces/tabs being the cause of an invalid file.
