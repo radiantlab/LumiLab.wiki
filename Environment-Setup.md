@@ -140,13 +140,14 @@ This should start the bundling process from the pre-built .spec file (PyInstalle
 If you need to make changes to the .spec file, you can do so by deleting the old .spec file to be replaced and then building from the command line. A new .spec file will be generated in this process, in addition to the app being bundled.
 
 * Use the '--add-data "[source];[destination]' flag for the files/directories to bundle.
-* Use the '-n "[Executable Name]"' flag to rename the resulting directory and executable. 
+* Use the '-n "[Executable Name]"' flag to rename the resulting directory and executable.
+* Use the '--noconsole' flag to hide the terminal window.
     * ***It's important to not include any space characters in this new name.***
 * Warning: using the '--onefile' flag can cause issues regarding source code file path references to resources, so keep the generated executable in the directory it was created in.
 
 For Version 1.0.0, this was the command run to bundle and generate the current .spec file:
 ```
-pyinstaller main.py -n "HDRICalibrationTool-windows" --add-data "src;src" --add-data "submodules/radiance_pipeline;submodules/radiance_pipeline" --clean --noconfirm --onefile --distpath ./
+pyinstaller main.py -n "HDRICalibrationTool-windows" --add-data "src;src" --add-data "submodules/radiance_pipeline;submodules/radiance_pipeline" --clean --noconfirm --noconsole --onefile --distpath ./
 ```
 
 You can ignore the 'build' directory generated upon bundling, as that contains temporary files PyInstaller used when bundling.
