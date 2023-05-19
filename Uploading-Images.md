@@ -7,3 +7,5 @@ Please note:
 * You must upload at least 2 images. HDRgen (which does the merging) wants at least 2 images else it will throw an error and the pipeline will fail.
 
 Each image uploaded displays the file name, and displays a small image preview. You can remove any image you have uploaded by clicking on the "Remove" button.
+
+![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/a5c339eb-2ccf-4ec2-b3ac-e5d3b4b1061c)
