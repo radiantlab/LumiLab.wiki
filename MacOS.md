@@ -1,1 +1,2 @@
-[The process of converting the current code to an exe has yet to be completed (goal for next term). Placeholder for now.]
+1. open Terminal
+2. find the desired location for installation. For example, ` cd Desktop ` would lead you to your desktop. 
