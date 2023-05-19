@@ -124,7 +124,7 @@ This is how you can rebundle our application after modifying it.
 
 To bundle the project with PyInstaller, navigate to the root directory /HDRICalibrationTool and open your Python 3.11.1 terminal, and reactivate your virtual environment you created earlier (see 'Create Your Virtual Environment' section above). Run the following command:
 
-`PyInstaller ./HDRICalibrationTool-windows.spec`
+`PyInstaller --clean --noconfirm --distpath ./ ./HDRICalibrationTool-windows.spec`
 
 This should start the bundling process from the pre-built .spec file (PyInstaller bundle config).
 
