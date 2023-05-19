@@ -11,9 +11,17 @@ Note: to install, just copy the binaries to its corresponding files. For example
 
 ***
 
-To run:
+To run, note that you will need an SSH key set up on your GitHub to access the submodule:
 
 ```
+$ git clone https://github.com/XiangyuLijoey/HDRICalibrationTool.git
+$ cd HDRICalibrationTool
+$ git submodule update --init --recursive --remote
 $ pip3 install -r requirements.txt
+$ python3 main.py
+```
+
+After everything is installed, it can simply be run with
+```
 $ python3 main.py
 ```
