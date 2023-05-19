@@ -117,6 +117,7 @@ The function to validate vignetting correction files. Parses and checks if the f
 * ro
 * go
 * bo
+
 Returns a boolean value if all of these exist or not. Formatting should not matter, as all whitespace is removed before checking.
 
 #### fc_validation()
@@ -131,6 +132,7 @@ The function to validate fisheye correction files. Parses and checks if the foll
 * go
 * bo
 * rad(r)
+
 Returns a boolean value if all of these exist or not. Formatting should not matter, as all whitespace is removed before checking.
 
 #### cf_validation()
@@ -138,6 +140,7 @@ The function to validate camera factor files. Parses and checks if the following
 * ro
 * go
 * bo
+
 Returns a boolean value if all of these exist or not. Formatting should not matter, as all whitespace is removed before checking.
 
 #### nd_validation()
@@ -145,6 +148,7 @@ The function to validate Neutral Density (ND) filter files. Parses and checks if
 * ro
 * go
 * bo
+
 Returns a boolean value if all of these exist or not. Formatting should not matter, as all whitespace is removed before checking.
 
 #### rsp_validation()
