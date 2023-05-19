@@ -1,7 +1,7 @@
 
 
 
-This page will guide you to running our application starting from cloning the repository. It is inteded for users who wish to modify the source code and how they can build the same environment and re-bundle the application.
+This page will guide you to running our application starting from cloning the repository. It is intended for users who wish to modify the source code and tells them how they can build the same environment and re-bundle the application.
 
 We will guide you through these steps:
 1. Cloning the repository
