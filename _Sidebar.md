@@ -34,10 +34,6 @@
 
 [Running the Pipeline]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Running-the-Pipeline
 
-* [Exporting][Exporting]
-
-[Exporting]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Exporting
-
 * [Formatting Calibration Files][Formatting Calibration Files]
 
 [Formatting Calibration Files]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Formatting-Calibration-Files
