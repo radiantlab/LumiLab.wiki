@@ -49,7 +49,7 @@
 [Environment Setup]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Environment-Setup
 
 
-# Making of 
+# About Development
 * [Libraries][Libraries]
 
 [Libraries]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Libraries
