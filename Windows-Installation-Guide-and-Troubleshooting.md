@@ -33,7 +33,7 @@ On the "Code" tab of the repository, click the green "Code" dropdown button and 
 
 ---
 # 2. Launching the application
-Once your code is downloaded and unzipped, you should have the directory '~\HDRICalibrationTool', where the '~' means whatever parent directory you have on your machine. This is the root directory of our app.
+Once your code is downloaded and unzipped, you should have the directory '~\HDRICalibrationTool', where the '\~' means whatever parent directory you have on your machine. This is the root directory of our app.
 
 Inside the app's root directory, you will find an executable called 'HDRICalibrationTool-windows.exe', which you can double-click to run, and the app will launch!
 
