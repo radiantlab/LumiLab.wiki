@@ -258,3 +258,57 @@ This function applies styling based on the src/styles/image_preview_styles.css s
 
 
 ---
+
+### src/user_interface/ui_main.py
+This class is the primary interface for the directory.
+
+#### setupUi()
+This function creates the mainwindow, loads the parameters from the cache, sets the stylesheets, routes the buttons, creates the frame, and then sets up each page.
+
+#### retranslateUi()
+This function sets the text for the buttons and labels of the UI.
+
+#### setActivePage()
+Upon activation, changes the page to whichever was input. Used as a click event function.
+
+#### setButtonStyling()
+Sets the stylesheet for each button in the sidebar.
+
+#### setCroppingValues()
+Takes the input field for diameter and crop dimensions and puts them into the parameter values that we will pass to the radiance application when Go is pressed.
+
+#### setLensValues()
+Takes the input field for view angles and puts them into the parameter values that we will pass to the radiance application when Go is pressed.
+
+#### setOutputDimensionValues()
+Takes the output X res and Y res from the input fields and puts them into the parameter values that we will pass to the radiance application when Go is pressed.
+
+#### goButtonClicked()
+Event function to verify that all the files are right, cache them, and create a progress window to call radiance pipeline
+
+#### openProgressWindow()
+Opens progress window.
+
+#### ingestCameraSettingsFormData()
+Calls the above setCroppingValues, setLensValues, and setOutputDimensionValues functions
+
+#### validateImages()
+Checks that the image count is correct
+
+#### validateCameraSettings()
+Checks for empty or missing files, sets error messages if they are invalid.
+
+#### validateCalibration()
+Checks for missing, invalid, or empty files and sets error messages if any are invalid.
+
+#### goButtonErrorDialogOpen()
+Blocks the go button and displays a message with all the errors.
+
+#### recoverCache()
+Loads the cache.json file into the parameters that will be input into the radiance application.
+
+#### saveCache()
+Generates a cache file by saving the current parameters.
+
+#### openWikiInBrowser()
+Tries to open the wiki when the help button is pressed.
