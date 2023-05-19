@@ -1,17 +1,20 @@
 Once you have uploaded all of your images to merge, the camera settings, and any necessary calibration and response function files, you can click the green "Go" button on the left sidebar in the app.
 
+## Missing files and empty fields
 If there is an issue with your input, the pipeline will not start and you will be told what needs to change.
 
 ![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/30b4e5dc-df85-4613-b047-4947378376d2)
 
 
 ---
+## Invalid files
 If you have uploaded a calibration or response function file and it is telling you that it it invalid, it may be formatted incorrectly. See the '~\HDRICalibrationTool\examples\inputs\parameters' directory for examples of each file. For specific formatting, see Clotilde Pierson's research paper linked in the "Home" page of this GitHub Wiki.
 
 ![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/c33d5b1a-1dc8-49cf-a6f9-1f6abfcaa77b)
 
 
 ---
+## Successful pipeline start
 Once your input is all valid, upon clicking the "Go" button, a progress bar window will appear shoing you the progress of the pipeline.
 
 Note: On some machinges, merging exposures may take a few minutes.
