@@ -40,7 +40,7 @@ Uses the setProperty function to set attributes on region widgets based on flags
 ### src/user_interface/upload_file_region.py
 This is a class for a creating region to insert into the application that has the ability to upload a single file to via drag and drop or a click-to-browse button. 
 
-It contains functions to perform simple validation on the uploaded file, based on the 4 types of calibration files (vignetting, fisheye correction, camera factor, ND filter) and the camera response function. These parse the uploaded file and depending on the type of file it is expecting, will set a flag 'fileIsValid', which can be accessed from the main window object for further validation logic.
+It contains functions to perform simple validation on the uploaded file, based on the 4 types of calibration files (vignetting, fisheye correction, calibration factor, ND filter) and the camera response function. These parse the uploaded file and depending on the type of file it is expecting, will set a flag 'fileIsValid', which can be accessed from the main window object for further validation logic.
 
 The class stores the file path of the uploaded file into the filePathLabel attribute, and sets the object's appropriate file path property in the main window through the validateFile() function.
 
@@ -136,7 +136,7 @@ The function to validate fisheye correction files. Parses and checks if the foll
 Returns a boolean value if all of these exist or not. Formatting should not matter, as all whitespace is removed before checking.
 
 #### cf_validation()
-The function to validate camera factor files. Parses and checks if the following variables are defined:
+The function to validate calibration factor files. Parses and checks if the following variables are defined:
 * ro
 * go
 * bo
@@ -152,7 +152,7 @@ The function to validate Neutral Density (ND) filter files. Parses and checks if
 Returns a boolean value if all of these exist or not. Formatting should not matter, as all whitespace is removed before checking.
 
 #### rsp_validation()
-The function to validate camera factor files. Parses and checks if the formatting matches the following:
+The function to validate response function files. Parses and checks if the formatting matches the following:
 * A function definition per R,G,B value, where the function is defined below
 * Starts with a single integer 'n', whose value represents the order of the response function
 * n + 1 numeric values, representing the factor of each term in the function, decreasing
