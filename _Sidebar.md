@@ -42,9 +42,11 @@
 
 [HDR-Output-Location]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/HDR-Output-Location
 
-* [Making Changes][Making Changes]
 
-[Making Changes]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/MakingChanges
+# Making Changes
+* [Environment Setup][Environment Setup]
+
+[Environment Setup]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Environment-Setup
 
 
 # Making of 
