@@ -29,6 +29,9 @@ As of v1.0.0, Windows users must have:
     * Python 3.11.1 required (v1.0.0 of our app is tested with this version).
         * Download version 3.11.1 on this page (scroll down a bit): https://www.python.org/downloads/release/python-3111/
 * To build an executable to run the application, certain Python modules are required. See the 'requirements.txt' file in the root directory of the repository for a list; see the 'Installing Dependencies' section below for a tutorial in automatically installing those modules to a Python virtual environment.
+* To clone the radiance_pipeline submodule, you may need a GitHub SSH key set up.
+    * See GitHub docs here for creating a key: https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
+    * See GitHub docs here for adding the key to your GitHub account: https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account 
 
 ***Note: Any directory that is a parent to the tool's cloned repository must **not** contain any space characters.***
 
