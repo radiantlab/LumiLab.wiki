@@ -37,6 +37,9 @@ Once your code is downloaded and unzipped, you should have the directory '~\HDRI
 
 Inside the app's root directory, you will find an executable called 'HDRICalibrationTool-windows.exe', which you can double-click to run, and the app will launch!
 
+![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/aa73e0f2-e789-40e0-a61e-50fc55a2d6db)
+
+
 ***[IMPORTANT]*** Please do not move the 'HDRICalibrationTool-windows.exe' file from the root directory, nor any of the source files in the following directories:
 * '~\HDRICalibrationTool\main.py'
 * '~\HDRICalibrationTool\src'
