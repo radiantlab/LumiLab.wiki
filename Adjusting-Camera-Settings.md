@@ -22,4 +22,4 @@ These fields determine the resolution of the output HDR image that will be creat
 
 ---
 
-![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/b756f086-94bf-4aab-9db3-26580622780a)
+![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/0eb0dc1b-b1fa-4e24-bdd7-f9aa2dad8625)
