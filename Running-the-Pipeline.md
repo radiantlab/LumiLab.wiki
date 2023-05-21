@@ -3,24 +3,24 @@ Once you have uploaded all of your images to merge, the camera settings, and any
 ## Missing files and empty fields
 If there is an issue with your input, the pipeline will not start and you will be told what needs to change.
 
-![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/30b4e5dc-df85-4613-b047-4947378376d2)
-
+![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/e489f8e7-c923-44ac-b601-4c9fc6112a9b)
 
 ---
 ## Invalid files
-If you have uploaded a calibration or response function file and it is telling you that it it invalid, it may be formatted incorrectly. See the '~\HDRICalibrationTool\examples\inputs\parameters' directory for examples of each file. For specific formatting, see Clotilde Pierson's research paper linked in the "Home" page of this GitHub Wiki.
+If you have uploaded a calibration or response function file and it is telling you that it it invalid, it may be formatted incorrectly or missing a variable definition-- see the '~\HDRICalibrationTool\examples\inputs\parameters' directory for examples of each file. For specific formatting, see Clotilde Pierson's research paper linked in the "Home" page of this GitHub Wiki.
 
-![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/c33d5b1a-1dc8-49cf-a6f9-1f6abfcaa77b)
+![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/d1c7301b-2e52-4270-8cd6-8346e6599a49)
 
 
 ---
 ## Successful pipeline start
-Once your input is all valid, upon clicking the "Go" button, a progress bar window will appear shoing you the progress of the pipeline.
+Once all your input is valid, upon clicking the "Go" button, a progress bar window will appear showing you the progress of the pipeline.
 
-Note: On some machinges, merging exposures may take a few minutes.
+Note:
+* On some machines, merging exposures may take a few minutes.
+* On Windows, you may see multiple terminal windows open and close rapidly-- that is caused by the Radiance software.
 
-![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/01662481-4e4c-47e7-9a3a-4f1264c491d4)
-
+![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/4baa3804-3e6b-4fdc-bd17-12c259c88c48)
 
 ---
 ## Cancelling an active pipeline process
