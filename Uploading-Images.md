@@ -12,4 +12,4 @@ The total number of images currently uploaded is displayed at the bottom left of
 
 Uploaded image paths are not cached across sessions.
 
-![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/a5c339eb-2ccf-4ec2-b3ac-e5d3b4b1061c)
+![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/0545d307-eb46-46b8-a9df-7c1b612e996b)
