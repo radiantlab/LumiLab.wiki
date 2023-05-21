@@ -4,5 +4,4 @@ You have the ability to 'opt-out' of uploading a specific file by checking the '
 
 Each calibration file will be cached after a session.
 
-![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/6b21bf44-adf2-4368-aa89-c5a4ebf92da7)
-
+![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/c5ba030b-af05-40e7-94e4-dda9163f59a4)
