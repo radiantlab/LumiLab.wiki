@@ -26,9 +26,20 @@ As of v1.0.0, Windows users must have:
 
 ---
 # 1. Downloading the source code from the repository
-![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/f53e9493-05ca-4dd7-8645-84f95e8b07a4)
 
-On the "Code" tab of the repository, click the green "Code" dropdown button and choose the "Download Zip" option. Once it downloads, you can unzip it to your desired location.
+You can download the latest release of the project by clicking on the latest release in the "Releases" section on the repository "Code" tab:
+
+![windows_download_1](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/f3a0fd67-a180-4c7e-afa4-2352ef47ed5c)
+
+
+Next, scroll down to the "Assets" section, and click to download the .zip file to the desired location on your computer. You can then unzip this.
+
+![windows_install_2](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/145e4579-a823-487d-947d-16ae9e578fd9)
+
+
+Alternatively, on the "Code" tab of the repository, click the green "Code" dropdown button and choose the "Download Zip" option. Once it downloads, you can unzip it to your desired location.
+
+![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/f53e9493-05ca-4dd7-8645-84f95e8b07a4)
 
 
 ---
