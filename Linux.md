@@ -1,12 +1,12 @@
 Requirements: Python3, pip3
 
-QT6 Base: https://archlinux.org/packages/extra/x86_64/qt6-base/
+QT6 Base: https://archlinux.org/packages/extra/x86_64/qt6-base/ (Or the package for whichever distribution you have).
 
 Radiance: https://www.radiance-online.org/
 
 hdrgen: http://anyhere.com/
 
-Note: to install, just copy the binaries to its corresponding files. For example, `/usr/local/radiance/bin/pcompos` would go in `/usr/local/bin/`.
+Note: to install radiance and HDRGen, just copy the binaries to its corresponding files. For example, `/usr/local/radiance/bin/pcompos` would go in `/usr/local/bin/`.
 
 
 ***
