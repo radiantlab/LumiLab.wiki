@@ -51,7 +51,7 @@ clotilde.pierson (at) oregonstate.edu
 ## Wiki
 
 This wiki has other pages that you can utilize to learn more about the app:
-* See the "Installation" section for Windows, MacOS, and Linux installation guides and general troubleshooting.
+* See the "Install and Run" section for Windows, MacOS, and Linux installation guides and general troubleshooting.
 * Our "Step by Step Guide" section has more info for each step of the user input, as well as where to find the output HDR image
 * The "Making Changes" section is for developers who wish to contribute to the project, and how they can set up the same build environment. For Windows users, it explains how to re-bundle the changed application using PyInstaller to create an updated executable.
 * See the "About Development" section to learn more about how this application was created, documentation, and what went into the design.
