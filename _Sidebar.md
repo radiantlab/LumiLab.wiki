@@ -34,6 +34,10 @@
 
 [Running the Pipeline]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Running-the-Pipeline
 
+* [Supported Input Files][Supported Input Files]
+
+[Supported Input Files]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Supported-Input-Files
+
 * [Formatting Calibration Files][Formatting Calibration Files]
 
 [Formatting Calibration Files]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Formatting-Calibration-Files
