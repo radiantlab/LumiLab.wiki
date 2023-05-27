@@ -27,19 +27,38 @@ As of v1.0.0, Windows users must have:
 ---
 # 1. Downloading the source code from the repository
 
+## 1a. Latest release
+
 You can download the latest release of the project by clicking on the latest release in the "Releases" section on the repository "Code" tab:
 
 ![windows_download_1](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/f3a0fd67-a180-4c7e-afa4-2352ef47ed5c)
 
 
-Next, scroll down to the "Assets" section, and click to download the .zip file to the desired location on your computer. You can then unzip this.
+Next, scroll down to the "Assets" section, and click to download the HDRICalibrationTool_USE_ME.zip file to the desired location on your computer. You can then unzip this.
+* Note: The reason that the release is in this .zip and not the 'Source code .zip' is that the radiance_pipeline Git submodule that our app relies on to actually process the user input can only be added to a git release as an additional binary upload, rather than replaceing the auto-generated 'Source code .zip'.
 
-![windows_install_2](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/145e4579-a823-487d-947d-16ae9e578fd9)
+<img width="914" alt="Untitled" src="https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/a0ea9d9e-8f29-4c1b-81c1-25d202b9a9ce">
 
 
-Alternatively, on the "Code" tab of the repository, click the green "Code" dropdown button and choose the "Download Zip" option. Once it downloads, you can unzip it to your desired location.
+
+## 1b. Code tab .zip
+
+Alternatively, on the "Code" tab of the repository, click the green "Code" dropdown button and choose the "Download Zip" option. Once it downloads, you can unzip it to your desired location 
+* Note: 
+    * This will NOT include the radiance_pipeline submodule files when downloaded this way (See Section on updating the submodule below).
+    * This does NOT guarantee that the .zip is the latest release-- it may include files that have changes in review. For the most stable version of the app, it is recommended to download via the Latest Release (See Section 1a).
 
 ![image](https://github.com/XiangyuLijoey/HDRICalibrationTool/assets/91287753/f53e9493-05ca-4dd7-8645-84f95e8b07a4)
+
+
+### Updating the radiance_pipeline submodule
+If your '~\HDRICalibrationTool\submodules\radiance_pipeline\' directory is empty, either by downloading via the Code tab in Section 1b, or you downloaded the incorrect .zip file in the Release section, you can grab the most recent version with Git.
+
+1. Open a Git terminal in the '~\HDRICalibrationTool' root directory.
+2. Run the following command: `git submodule --init --remote --recursive`
+
+Your \radiance_pipeline directory should now be populated with files.
+
 
 
 ---
