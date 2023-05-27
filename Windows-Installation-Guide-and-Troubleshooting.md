@@ -17,7 +17,7 @@ As of v1.0.0, Windows users must have:
     * Download here: https://floyd.lbl.gov/radiance/framed.html
 * HDRgen must be installed and on the PATH
     * Windows release here: http://anyhere.com/#:~:text=Unsupported%20command%2Dline%20HDR%20image%20builder%20for%20Windows
-* Git must be installed so you can clone, edit, then push changes to our source code repository
+* Git must be installed so you can clone, edit, then push changes to our source code repository, as well as retrieve the necessary radiance_pipeline submodule files if you download this repository using the method in Section 1b.
     * This is not a requirement if you only wish to use the current working version of the app, but it is an option.
     * Download here: https://git-scm.com/downloads
     * I like using a git GUI interface like Fork (see: https://git-fork.com/)
