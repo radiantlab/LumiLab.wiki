@@ -52,6 +52,10 @@
 
 [Environment Setup]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Environment-Setup
 
+* [DEVELOPERS, READ ME BEFORE CREATING RELEASES][DEVELOPERS-READ-ME-BEFORE-CREATING-RELEASES]
+
+[DEVELOPERS-READ-ME-BEFORE-CREATING-RELEASES]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/%5BDevelopers%5D-READ-ME-BEFORE-CREATING-RELEASES!
+
 
 # About Development
 * [Libraries][Libraries]
@@ -73,7 +77,3 @@
 * [Repo File Structure][Repo-File-Structure]
 
 [Repo-File-Structure]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Repo-File-Structure
-
-* [DEVELOPERS, READ ME BEFORE CREATING RELEASES][DEVELOPERS-READ-ME-BEFORE-CREATING-RELEASES]
-
-[DEVELOPERS-READ-ME-BEFORE-CREATING-RELEASES]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/%5BDevelopers%5D-READ-ME-BEFORE-CREATING-RELEASES!
