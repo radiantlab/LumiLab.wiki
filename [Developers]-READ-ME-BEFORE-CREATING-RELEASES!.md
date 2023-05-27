@@ -1,3 +1,5 @@
+Before anything else, make sure to change the release # to the correct one in `src/user_interface/ui_main.py`
+
 Because git submodules and releases don't interact well, you have to do the release binaries manually. Here's how to do it:
 ```
 $ mkdir hdri_release_whatever # call it whatever you want, we won't upload this
