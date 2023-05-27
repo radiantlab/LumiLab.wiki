@@ -70,6 +70,6 @@
 
 [Repo-File-Structure]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Repo-File-Structure
 
-* [\[Developer] READ ME BEFORE CREATING RELEASES!][\[Developers\]-READ-ME-BEFORE-CREATING-RELEASES!]
+* [DEVELOPERS, READ ME BEFORE CREATING RELEASES][DEVELOPERS-READ-ME-BEFORE-CREATING-RELEASES]
 
-[\[Developers\]-READ-ME-BEFORE-CREATING-RELEASES!]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/%5BDevelopers%5D-READ-ME-BEFORE-CREATING-RELEASES!
+[DEVELOPERS-READ-ME-BEFORE-CREATING-RELEASES]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/%5BDevelopers%5D-READ-ME-BEFORE-CREATING-RELEASES!
