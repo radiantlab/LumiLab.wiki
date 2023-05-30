@@ -1,22 +1,25 @@
-Requirements: Python3, pip3
+## Requirements: 
 
-QT6 Base: https://archlinux.org/packages/extra/x86_64/qt6-base/ (Or the package for whichever distribution you have).
+- [Python3](https://www.python.org/downloads/)
 
-Radiance: https://www.radiance-online.org/
+- [Pip3](https://pypi.org/project/pip/)
 
-hdrgen: http://anyhere.com/
+- QT6 Base: https://archlinux.org/packages/extra/x86_64/qt6-base/ (Or the package for whichever distribution you have: [arch](https://archlinux.org/packages/extra/x86_64/qt6-base/))
 
-Note: to install radiance and HDRGen, just copy the binaries to its corresponding files. For example, `/usr/local/radiance/bin/pcompos` would go in `/usr/local/bin/`.
+- Radiance: https://www.radiance-online.org/
 
+- HDRGen: http://anyhere.com/
 
-***
+Note: to install radiance and HDRGen, just copy the binaries to its corresponding files in root. For example, `/usr/local/radiance/bin/pcompos` would go in `/usr/local/bin/`.
 
-To run, note that you will need an SSH key set up on your GitHub to access the submodule:
+## Run
+
+To run, note that you will need an [SSH key set up on your GitHub](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) to access the submodule.
 
 ```
 $ git clone https://github.com/XiangyuLijoey/HDRICalibrationTool.git
 $ cd HDRICalibrationTool
-$ git submodule update --init --recursive --remote
+$ git submodule update --init --recursive --remote # SSH key needed for this step
 $ pip3 install -r requirements.txt
 $ python3 main.py
 ```
