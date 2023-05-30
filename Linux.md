@@ -4,7 +4,7 @@
 
 - [Pip3](https://pypi.org/project/pip/)
 
-- QT6 Base: https://archlinux.org/packages/extra/x86_64/qt6-base/ (Or the package for whichever distribution you have: [arch](https://archlinux.org/packages/extra/x86_64/qt6-base/))
+- [QT6 Base](https://archlinux.org/packages/extra/x86_64/qt6-base/) (Or the package for whichever distribution you have: [arch](https://archlinux.org/packages/extra/x86_64/qt6-base/))
 
 - [Radiance](https://www.radiance-online.org/)
 
