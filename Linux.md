@@ -6,11 +6,11 @@
 
 - QT6 Base: https://archlinux.org/packages/extra/x86_64/qt6-base/ (Or the package for whichever distribution you have: [arch](https://archlinux.org/packages/extra/x86_64/qt6-base/))
 
-- Radiance: https://www.radiance-online.org/
+- [Radiance](https://www.radiance-online.org/)
 
-- HDRGen: http://anyhere.com/
+- [HDRGen](http://anyhere.com/)
 
-Note: to install radiance and HDRGen, just copy the binaries to its corresponding files in root. For example, `/usr/local/radiance/bin/pcompos` would go in `/usr/local/bin/`.
+Note: to install radiance and HDRGen, just copy the binaries to its corresponding files in root. For example, `<unzipped radiance root>/usr/local/radiance/bin/pcompos` would go in `/usr/local/bin/pcompos`.
 
 ## Run
 
