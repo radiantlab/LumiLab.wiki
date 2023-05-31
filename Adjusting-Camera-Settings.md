@@ -6,7 +6,7 @@ The camera settings are formatted as a form to input text. There is no form 'sub
 All text input fields and the response function file will be cached across sessions after you click "Go".
 
 ---
-## Form Fields
+## Form fields
 
 For example camera lens settings, see the 'ImageLensInformation.txt' file located in the '~\HDRICalibrationTool\examples\inputs\parameters\camera_settings' directory.
 
@@ -19,6 +19,11 @@ These fields determine the viewing angle of the lens used. It is recommended tha
 ### Output Image Dimensions
 These fields determine the resolution of the output HDR image that will be created.
 
+
+## Camera response function
+For example formatting, see the "Formatting Calibration Files" page on the Wiki.
+
+***Uploading .cr2 image files will automatically disable the region for uploading a response function file, as raw images do not need this file.***
 
 ---
 
