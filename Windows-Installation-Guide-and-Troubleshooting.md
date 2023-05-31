@@ -30,6 +30,7 @@ As of v1.0.0, Windows users must have:
         * Documentation: https://pfstools.sourceforge.net/documentation.html
     * raw2hdr 
         * Download (tgz): http://www.anyhere.com/gward/pickup/raw2hdr.tgz
+            * Copy URL, paste into browser to start download-- clicking on link will not work.
             * ***This zipped tar file includes both the 'dcraw' and 'exiftool' required tools in addition to the raw2hdr script, and all three must be added to your path.***
         * Unofficial documentation: [https://www.radiance-online.org//pipermail/hdri/2012-February/000363.html](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.radiance-online.org%2Fpipermail%2Fhdri%2F2012-February%2F000363.html&data=05%7C01%7Cklumpn%40g-mx.oregonstate.edu%7Cd9a62b0d22d04254439e08db259c587a%7Cce6d05e13c5e4d6287a84c4a2713c113%7C0%7C0%7C638145125647204791%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=DFBrl4jjc916lEASM5M9K6jcCOp5%2BYVjVvY0WvPvjyo%3D&reserved=0)
 
