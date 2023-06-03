@@ -6,7 +6,7 @@ Installing raw2hdr can be a fairly difficult process. It requires the following:
 
 - [raw2hdr](http://www.anyhere.com/gward/pickup/raw2hdr.tgz)
 
-- A correct installation of [dcraw](https://www.dechifro.org/dcraw/). A lot of binaries online are incompatible with with other systems, so you may need to compile it for your system -- see the tutorial.
+- A correct installation of [dcraw](https://www.dechifro.org/dcraw/). A lot of binaries online are incompatible with with other systems, so you may need to compile it for your system -- see the dcraw page.
 
 - [perl](https://www.perl.org/)
 
