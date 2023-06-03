@@ -46,6 +46,10 @@
 
 [HDR-Output-Location]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/HDR-Output-Location
 
+* [Raw image files][Raw-Image-Files]
+
+[Raw-Image-Files]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Raw-image-files
+
 
 # Making Changes
 * [Environment Setup][Environment Setup]
