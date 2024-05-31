@@ -1,9 +1,11 @@
+
+# Version 1.0.0
 * [Home][Home]
 
 [Home]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki
 
 
-# Install and Run
+## Install and Run
 * [Windows][Windows-Installation-Guide-and-Troubleshooting]
 
 [Windows-Installation-Guide-and-Troubleshooting]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Windows-Installation-Guide-and-Troubleshooting
@@ -17,7 +19,7 @@
 [Linux]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Linux
 
 
-# Step By Step Guide
+## Step By Step Guide
 * [Uploading Images][Uploading Images]
 
 [Uploading Images]: https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Uploading-Images
@@ -51,7 +53,7 @@
 [Raw-Image-Files]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Raw-image-files
 
 
-# Making Changes
+## Making Changes
 * [Environment Setup][Environment Setup]
 
 [Environment Setup]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Environment-Setup
@@ -61,7 +63,7 @@
 [DEVELOPERS-READ-ME-BEFORE-CREATING-RELEASES]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/%5BDevelopers%5D-READ-ME-BEFORE-CREATING-RELEASES!
 
 
-# About Development
+## About Development
 * [Libraries][Libraries]
 
 [Libraries]:https://github.com/XiangyuLijoey/HDRICalibrationTool/wiki/Libraries
